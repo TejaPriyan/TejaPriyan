@@ -7,7 +7,7 @@
 
 <!-- Typing SVG Animation -->
 <a href="https://github.com/TejaPriyan">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=760&lines=Creator+of+Trace+%E2%80%94+The+X-ray+for+the+Web;Architect+of+MotionLab+%E2%80%94+Kinetic+Physics+%26+Typography;Fine-Tuner+of+Tejapriyan-8B+Offline+AI+Model+(GRPO+RL);Full-Stack+Architect+%E2%80%A2+WebGL+3D+%26+Creative+Engineering;Real-Time+Computer+Vision+%26+YOLOv8+Safety+Pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=780&lines=Creator+of+Trace+%26+AGENT+READY+%E2%80%94+Web+%26+AI+Auditing;Media+Forensics+(C2PA)+%26+Real-Time+WebGL+Video+Studios;GPT-2+Circuit+Interpretability+%26+Tejapriyan-8B+(GRPO+RL);3D+Multiplayer+Worlds+(Three.js+%2B+WebRTC+%2B+Phaser+3);74+Public+Open-Source+Repos+%E2%80%A2+Zero-Vuln+CI+Verified" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -22,7 +22,7 @@
 </a>
 &nbsp;
 <a href="https://github.com/TejaPriyan?tab=repositories">
-  <img src="https://img.shields.io/badge/PUBLIC%20REPOS-40-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositories"/>
+  <img src="https://img.shields.io/badge/PUBLIC%20REPOS-74-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositories"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/tejapriyan/">
@@ -49,16 +49,16 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm an **AI Systems Engineer and Creative Full-Stack Architect** focused on high-performance web applications, edge intelligence, kinetic physics simulations, and generative artificial intelligence.
+I'm an **AI Systems Engineer and Creative Full-Stack Architect** focused on high-performance web applications, mechanistic interpretability, client-side media forensics, real-time WebGL creative studios, and interactive 3D multiplayer games.
 
-I build software that bridges computational rigor with high aesthetic fidelity — from quantized offline LLMs and computer vision safety pipelines to deep website intelligence platforms and interactive 3D WebGL worlds.
+I build software that bridges computational rigor with high aesthetic fidelity — from C2PA provenance verifiers and AI agent readiness crawlers to quantized offline LLMs, browser video editors, and 120Hz Three.js worlds.
 
 ### 🚀 What I'm Actively Engineering:
-- 🔍 **Deep Web Intelligence & Auditing:** Architecting [Trace](https://github.com/TejaPriyan/Trace), a streaming recursive website crawler, live architectural graph generator, and automated security posture auditor.
-- ⚡ **Kinetic Physics & Creative Coding:** Developing [MotionLab](https://github.com/TejaPriyan/MotionLab), a real-time kinetic typography studio with Matter.js rigid-body physics and procedural audio synthesis.
-- 🧠 **Local LLMs & Offline Intelligence:** Fine-tuning quantized models (like `Tejapriyan-8B-GGUF` via GRPO reinforcement learning) for private, zero-cloud execution.
-- 👁️ **Computer Vision & Safety:** Deploying real-time YOLOv8 object detection and automatic license plate recognition (ANPR) systems.
-- 🌐 **Full-Stack & 3D Interactive Web:** Building modern Next.js 15, Node.js, and Three.js applications deployed across Vercel and Render.
+- 🤖 **AI Agent & Web Intelligence:** Building [AGENT READY](https://tejapriyan-agent-ready.vercel.app) (deterministic 8-category AI agent audit for `llms.txt`, `agents.txt`, MCP, and SSRF-hardened crawling) alongside [Trace](https://tracewebsite.vercel.app) and [World-Trace](https://world-trace.vercel.app).
+- 🛡️ **Media Provenance & Zero-Knowledge Crypto:** Shipping [IS THIS REAL](https://is-this-real-c2pa.vercel.app) (100% client-side C2PA Content Credentials verifier) plus [Hopkey](https://hopkey.vercel.app), [AudioVault](https://tejapriyan.github.io/AudioVault/), and [StegoShare](https://stegoshare-six.vercel.app).
+- 🎬 **Browser Video, Chroma-Key & Motion Studios:** Developing [MotionMint Studio](https://motionmint-studio-rho.vercel.app), [ChromaForge](https://tejapriyan-green-screen-studio.vercel.app), [ASCII Motion Studio](https://tejapriyan-ascii-motion.vercel.app), [TEJAX Cinematic Engine](https://tejapriyan-cinematic-engine.vercel.app), and [MotionLab](https://motionlab1.vercel.app/).
+- 🧠 **Mechanistic Interpretability & Local LLMs:** Reverse-engineering transformer attention circuits in [GPT-2 Circuit Lab](https://tejapriyan-gpt2-circuit-lab.vercel.app) and fine-tuning `Tejapriyan-8B-GGUF` via GRPO reinforcement learning.
+- 🎮 **3D Multiplayer & Arcade Worlds:** Creating [THE INFINITE HEIST](https://tejapriyan-infinite-heist.vercel.app), [PROJECT X](https://tejapriyan-project-x.vercel.app), [SUNRIFT](https://tejapriyan-sunrift.vercel.app), [ANIMEVERSE](https://tejapriyan-animeverse.vercel.app), [PLAYVERSE](https://playverse-production.up.railway.app), and [REALCRAFT](https://realcraft-kappa.vercel.app).
 
 </td>
 <td width="45%" valign="top">
@@ -67,23 +67,23 @@ I build software that bridges computational rigor with high aesthetic fidelity �
 const tejaPriyan = {
   name: "Teja Priyan",
   role: "AI Engineer & Full-Stack Architect",
-  status: "Shipping high-impact AI & web systems ⚡",
+  status: "Shipping 74 open-source AI, WebGL & media apps ⚡",
   flagshipModel: "Tejapriyan-8B-GGUF",
-  
+
   coreArsenal: {
-    ai_ml: ["PyTorch", "YOLOv8", "OpenCV", "Ollama", "Hugging Face"],
-    web: ["Next.js 15", "TypeScript", "React", "Node.js", "Three.js", "Matter.js"],
-    languages: ["Python", "TypeScript", "JavaScript", "Java", "C++", "SQL"]
+    ai_ml: ["PyTorch", "TransformerLens", "YOLOv8", "OpenCV", "Ollama", "Hugging Face"],
+    web: ["Next.js 16", "React 19", "TypeScript", "Vite 8", "Three.js", "Phaser 3", "WebRTC"],
+    languages: ["TypeScript", "Python", "JavaScript", "Kotlin", "Java", "C++", "SQL"]
   },
-  
-  passions: [
-    "High-Performance Web Intelligence (Trace)",
-    "Kinetic Physics & Creative Coding (MotionLab)",
-    "Offline-First Private AI Models",
-    "Computer Vision & Edge Inference",
-    "WebGL 3D Digital Experiences"
+
+  focusAreas: [
+    "AI Agent Readiness & Web Intelligence",
+    "Client-Side C2PA Forensics & Zero-Knowledge Tools",
+    "Mechanistic Interpretability & Offline LLMs",
+    "Real-Time WebGL Video & Motion Studios",
+    "120Hz 3D Browser Games & Multiplayer Worlds"
   ],
-  
+
   location: "India 🇮🇳",
   motto: "Turn imagination into logic, and logic into unforgettable experience."
 };
@@ -101,37 +101,39 @@ const tejaPriyan = {
 
 ### 💻 Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,c,html,css&theme=dark&perline=8" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=ts,py,js,kotlin,java,cpp,html,css&theme=dark&perline=8" alt="Languages"/>
 </p>
 
-### 🧠 Artificial Intelligence, Machine Learning & Computer Vision
+### 🧠 Artificial Intelligence, Interpretability & Computer Vision
 <p align="center">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,py&theme=dark&perline=4" alt="AI Stack"/>
   <br>
+  <img src="https://img.shields.io/badge/TransformerLens-Interpretability-7c3aed?style=for-the-badge&logoColor=white" alt="TransformerLens"/>
   <img src="https://img.shields.io/badge/YOLOv8-Real_Time_Vision-00F0FF?style=for-the-badge&logoColor=black" alt="YOLOv8"/>
   <img src="https://img.shields.io/badge/Hugging_Face-Models-FFAA00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
   <img src="https://img.shields.io/badge/Ollama-Offline_LLMs-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/GRPO-Reinforcement_Learning-7c3aed?style=for-the-badge&logoColor=white" alt="GRPO"/>
+  <img src="https://img.shields.io/badge/GRPO-Reinforcement_Learning-10b981?style=for-the-badge&logoColor=white" alt="GRPO"/>
 </p>
 
-### 🎨 Frontend, 3D WebGL & Physics Engines
+### 🎨 Frontend, 3D WebGL, Video & Physics Engines
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,threejs,tailwind,html,css&theme=dark&perline=7" alt="Frontend"/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,vite,threejs,tailwind,html,css&theme=dark&perline=8" alt="Frontend"/>
   <br>
   <img src="https://img.shields.io/badge/Three.js-WebGL_3D-7c3aed?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"/>
-  <img src="https://img.shields.io/badge/Matter.js-2D_Physics-E04E39?style=for-the-badge&logoColor=white" alt="Matter.js"/>
-  <img src="https://img.shields.io/badge/Framer_Motion-Smooth_Animations-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion"/>
+  <img src="https://img.shields.io/badge/Phaser_3-2D_RPG_Engine-06b6d4?style=for-the-badge&logoColor=white" alt="Phaser 3"/>
+  <img src="https://img.shields.io/badge/Remotion_4-Programmatic_Video-0055FF?style=for-the-badge&logoColor=white" alt="Remotion"/>
+  <img src="https://img.shields.io/badge/WebGL_%26_C2PA_WASM-Local_Media-E04E39?style=for-the-badge&logoColor=white" alt="WebGL"/>
   <img src="https://img.shields.io/badge/Web_Audio_API-Procedural_Sound-FF8800?style=for-the-badge&logoColor=white" alt="Web Audio"/>
 </p>
 
-### ⚡ Backend, Real-Time Streams, Databases & Cloud
+### ⚡ Backend, Real-Time Streams, Mobile & Cloud
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis,docker,git,github,vscode,vercel&theme=dark&perline=10" alt="Backend & Tools"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis,docker,androidstudio,git,github,vercel&theme=dark&perline=10" alt="Backend & Tools"/>
   <br>
-  <img src="https://img.shields.io/badge/Server_Sent_Events-Real_Time_SSE-00DC82?style=for-the-badge&logoColor=white" alt="SSE"/>
-  <img src="https://img.shields.io/badge/SQLite-sql.js-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Socket.io-WebSocket_Mesh-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/>
-  <img src="https://img.shields.io/badge/Render-Cloud_Platform-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
+  <img src="https://img.shields.io/badge/WebRTC-Proximity_Voice_%26_P2P-00DC82?style=for-the-badge&logoColor=black" alt="WebRTC"/>
+  <img src="https://img.shields.io/badge/Socket.io-Multiplayer_Mesh-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android"/>
+  <img src="https://img.shields.io/badge/Railway_%26_Render-Cloud-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Cloud"/>
 </p>
 
 </div>
@@ -142,66 +144,28 @@ const tejaPriyan = {
 
 <table>
 
-<!-- Flagship Project 1: TRACE -->
+<!-- Flagship 1: AGENT READY & TRACE -->
 <tr>
 <td width="65%" valign="top">
 
-### 🔍 TRACE — The X-ray for the Web
-An interactive **Website Intelligence, Architectural Visualization, and Technical Audit Platform**. Powered by a streaming recursive crawler with Server-Sent Events (SSE), TRACE deconstructs any live website down to its bare metal in real-time.
+### 🤖 AGENT READY & 🔍 TRACE — AI Agent Readiness & Web Intelligence
+Two complementary web-auditing engines engineered for modern websites and AI crawlers:
 
-- **Recursive Crawler & Visual Map:** Crawls up to 150 pages with depth/concurrency controls, generating force-directed architecture graphs and journey path visualizers.
-- **Dynamic Security Engine:** Audits live HTTP headers, calculates real-time security posture scores, and generates copy-paste CSP fixes with dynamic third-party origin whitelisting.
-- **Tech Fingerprinting & Recommendations:** Classifies analytics, CMS, fonts, and frameworks, providing actionable, prioritized site recommendations.
-- **Tech Stack:** Next.js 15, TypeScript, Tailwind CSS, SSE Streaming, D3.js / SVG, Vercel Serverless
+- **AGENT READY:** Deterministic 8-category scorer analyzing `llms.txt`, `agents.txt`, `robots.txt`, MCP endpoints, structured data, semantic landmarks, and SSRF-hardened crawling on Next.js 16 Turbopack.
+- **TRACE:** Real-time SSE recursive crawler deconstructing live websites into interactive architecture graphs, security posture scores, and dynamic CSP recommendations.
 
 🔗 **Links:**
-- 📂 **GitHub Repository:** [TejaPriyan/Trace](https://github.com/TejaPriyan/Trace)
-- 🌐 **Live Web Platform:** [tracewebsite.vercel.app](https://tracewebsite.vercel.app/)
+- 🤖 **AGENT READY:** [Live App](https://tejapriyan-agent-ready.vercel.app) • [GitHub Repo](https://github.com/TejaPriyan/agent-ready)
+- 🔍 **TRACE:** [Live App](https://tracewebsite.vercel.app) • [GitHub Repo](https://github.com/TejaPriyan/Trace)
 
 </td>
 <td width="35%" valign="top">
 
-<img src="https://img.shields.io/badge/Next.js_15-Full_Stack-000000?style=flat-square&logo=next.js" alt="Next.js 15"/>
+<img src="https://img.shields.io/badge/Next.js_16-Turbopack-000000?style=flat-square&logo=next.js" alt="Next.js 16"/>
 <br>
-<img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/AI_Agent_Audit-llms.txt_%26_MCP-06b6d4?style=flat-square" alt="AI Agent Audit"/>
 <br>
-<img src="https://img.shields.io/badge/SSE_Streaming-Real_Time-00DC82?style=flat-square" alt="SSE"/>
-<br>
-<img src="https://img.shields.io/badge/Security_Audit-Dynamic_CSP-DC2626?style=flat-square" alt="Security"/>
-<br>
-<img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel" alt="Vercel"/>
-
-</td>
-</tr>
-
-<tr><td colspan="2"><br></td></tr>
-
-<!-- Flagship Project 2: MotionLab -->
-<tr>
-<td width="65%" valign="top">
-
-### ⚡ MotionLab — Kinetic Typography & Physics Laboratory
-An interactive **kinetic typography, physics simulation, and creative coding playground**. Features 7 procedural animation modes with real-time rigid-body dynamics and procedural audio synthesis.
-
-- **Kinetic Physics Engine:** Powered by Matter.js rigid-body physics, fluid mouse repulsion, dynamic gravity manipulation, and particle collision dynamics.
-- **7 Experimental Modes:** Wave, Explosion, Liquid, Spiral, Ripple, Orbital, and Magnetic kinetic behaviors with 60fps canvas performance.
-- **Synthesis & Recording:** Integrated Web Audio API frequency synthesis mapped to physics velocity, plus one-click 60fps WebM video recording and SVG frame exports.
-- **Tech Stack:** HTML5 Canvas, Matter.js, Web Audio API, JavaScript (ES6+), CSS3
-
-🔗 **Links:**
-- 📂 **GitHub Repository:** [TejaPriyan/MotionLab](https://github.com/TejaPriyan/MotionLab)
-- 🌐 **Live Web Demo:** [motionlab1.vercel.app](https://motionlab1.vercel.app/)
-
-</td>
-<td width="35%" valign="top">
-
-<img src="https://img.shields.io/badge/Matter.js-2D_Physics-E04E39?style=flat-square" alt="Matter.js"/>
-<br>
-<img src="https://img.shields.io/badge/HTML5_Canvas-60fps_Replay-E34F26?style=flat-square" alt="Canvas"/>
-<br>
-<img src="https://img.shields.io/badge/Web_Audio-Procedural_Sound-FF8800?style=flat-square" alt="Web Audio"/>
-<br>
-<img src="https://img.shields.io/badge/Kinetic_Typography-Creative_Coding-7c3aed?style=flat-square" alt="Typography"/>
+<img src="https://img.shields.io/badge/SSRF_Hardened-NDJSON_Streaming-DC2626?style=flat-square" alt="Security"/>
 <br>
 <img src="https://img.shields.io/badge/Vercel-Live-000000?style=flat-square&logo=vercel" alt="Vercel"/>
 
@@ -210,186 +174,155 @@ An interactive **kinetic typography, physics simulation, and creative coding pla
 
 <tr><td colspan="2"><br></td></tr>
 
-<!-- Flagship Project 3: Tejapriyan AI Model -->
+<!-- Flagship 2: IS THIS REAL -->
 <tr>
 <td width="65%" valign="top">
 
-### 🧠 Tejapriyan AI — Personal Offline & Browser AI Assistant
-An advanced AI assistant designed to run **100% locally and privately** using the custom `Tejapriyan-8B` quantized model via Ollama, or instantly in the browser with zero cloud dependencies.
+### 🛡️ IS THIS REAL — Client-Side C2PA Content Credentials Verifier
+A 100% browser-local image provenance inspector powered by `@contentauth/c2pa-web` WebAssembly with strict zero-upload privacy guarantees.
 
-- **Fine-Tuning:** 8-billion parameter LLM fine-tuned with **GRPO (Group Relative Policy Optimization)** for verifiable SQL reasoning and structured code synthesis.
-- **Local Privacy:** Full offline execution with zero telemetry, data tracking, or external API reliance.
-- **Tech Stack:** React, Next.js, Vite, Ollama, Hugging Face, TypeScript
+- **Cryptographic Verification:** Parses JUMBF manifests, validates X.509 signing chains, inspects edit histories, and detects post-signing tampering entirely in-browser.
+- **Zero-Network Privacy:** Disables remote manifest & OCSP fetches across every verification path so sensitive images never leave the user's device.
 
 🔗 **Links:**
-- 📂 **GitHub Repository:** [TejaPriyan/tejapriyan-ai-model](https://github.com/TejaPriyan/tejapriyan-ai-model)
-- 🌐 **Live Website:** [tejapriyan-ai-model.vercel.app](https://tejapriyan-ai-model.vercel.app/)
-- 🤗 **Hugging Face Model:** [Tejapriyan-8B-GGUF](https://huggingface.co/teja161615/Tejapriyan-8B-GGUF)
+- 📂 **GitHub Repository:** [TejaPriyan/is-this-real](https://github.com/TejaPriyan/is-this-real)
+- 🌐 **Live Web App:** [is-this-real-c2pa.vercel.app](https://is-this-real-c2pa.vercel.app)
 
 </td>
 <td width="35%" valign="top">
 
-<img src="https://img.shields.io/badge/AI_Model-8B_Parameters-7c3aed?style=flat-square" alt="8B Model"/>
+<img src="https://img.shields.io/badge/C2PA_WASM-Content_Credentials-7c3aed?style=flat-square" alt="C2PA"/>
 <br>
-<img src="https://img.shields.io/badge/100%25_Offline-Zero_Cloud-06b6d4?style=flat-square" alt="Offline"/>
+<img src="https://img.shields.io/badge/100%25_Local-Zero_Uploads-10b981?style=flat-square" alt="Zero Uploads"/>
 <br>
-<img src="https://img.shields.io/badge/GRPO-Reinforcement_Learning-10b981?style=flat-square" alt="GRPO"/>
+<img src="https://img.shields.io/badge/React_%2B_TypeScript-31_Tests_Passing-3178C6?style=flat-square&logo=typescript" alt="TypeScript"/>
 <br>
-<img src="https://img.shields.io/badge/Hugging_Face-GGUF-FFD21E?style=flat-square" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Vercel-Live-000000?style=flat-square&logo=vercel" alt="Vercel"/>
 
 </td>
 </tr>
 
 <tr><td colspan="2"><br></td></tr>
 
-<!-- Flagship Project 4: Glass-Tech Sanctuary -->
+<!-- Flagship 3: Browser Video & Motion Studios -->
 <tr>
 <td width="65%" valign="top">
 
-### 🏛️ Glass-Tech Sanctuary 2026 (`myself-tejapriyan`)
-An immersive interactive digital universe combining biomedical 3D inspection, cyberpunk engineering gadgets, generative AI, and real-time multiplayer gaming.
+### 🎬 Browser Video, Green-Screen & Motion Design Suite
+A full family of zero-install, real-time creative studios running directly in the browser:
 
-- **3D Biomedical Visualization:** Interactive WebGL orbital exploration of human neuroanatomy (`human_brain.glb`) and real-time Beating Heart 3D cardiac cycle simulation.
-- **Ami AI Companion:** Conversational intelligence engine with medical/engineering Q&A, dynamic quiz generation, debate modes, and collaborative storytelling.
-- **Mind & Skill Suite:** Playable mini-games (Neural Memory, Typing Race, Drug Matcher, Minesweeper) with global leaderboards and XP leveling.
-- **Tech Stack:** Three.js, WebGL, Node.js, Express.js, Socket.io, PWA Service Workers, Generative AI
+- **MotionMint Studio:** Multi-track browser video editor with 15 editable templates, Web Audio routing, keyframed typography, and local backup archives (187 unit tests).
+- **ChromaForge (`ai-green-screen-video-editor`):** Real-time WebGL chroma-key & green-screen studio with 15+ virtual 3D/gradient studio scenes.
+- **ASCII Motion Studio:** Local-only photo & video to animated color ASCII art renderer with zero external network calls.
+- **TEJAX Cinematic Engine:** Broadcast reel studio with synchronized voiceovers, SRT captions, and live storyboard playback.
 
 🔗 **Links:**
-- 📂 **GitHub Repository:** [TejaPriyan/myself-tejapriyan](https://github.com/TejaPriyan/myself-tejapriyan)
-- 🌐 **Live Web App:** [tejapriyan.github.io/myself-tejapriyan](https://tejapriyan.github.io/myself-tejapriyan/)
+- 🎞️ **MotionMint Studio:** [Live App](https://motionmint-studio-rho.vercel.app) • [Repo](https://github.com/TejaPriyan/motionmint-studio)
+- 🟩 **ChromaForge:** [Live App](https://tejapriyan-green-screen-studio.vercel.app) • [Repo](https://github.com/TejaPriyan/ai-green-screen-video-editor)
+- ⌨️ **ASCII Motion Studio:** [Live App](https://tejapriyan-ascii-motion.vercel.app) • [Repo](https://github.com/TejaPriyan/ascii-motion-studio)
+- 🎥 **TEJAX Cinematic Engine:** [Live App](https://tejapriyan-cinematic-engine.vercel.app) • [Repo](https://github.com/TejaPriyan/tejax-cinematic-engine)
 
 </td>
 <td width="35%" valign="top">
 
-<img src="https://img.shields.io/badge/Three.js-WebGL_3D-7c3aed?style=flat-square" alt="Three.js"/>
+<img src="https://img.shields.io/badge/WebGL_2-Real_Time_Chroma-00DC82?style=flat-square" alt="WebGL 2"/>
 <br>
-<img src="https://img.shields.io/badge/Ami_AI-Conversational-00F0FF?style=flat-square" alt="Ami AI"/>
+<img src="https://img.shields.io/badge/Multi_Track-Timeline_Editor-7c3aed?style=flat-square" alt="Video Editor"/>
 <br>
-<img src="https://img.shields.io/badge/Socket.io-Multiplayer-010101?style=flat-square" alt="Socket.io"/>
+<img src="https://img.shields.io/badge/Next.js_16_%2B_Vite_8-Zero_Vulns-000000?style=flat-square" alt="Next 16"/>
 <br>
-<img src="https://img.shields.io/badge/Render-Live-46E3B7?style=flat-square" alt="Render"/>
+<img src="https://img.shields.io/badge/Vercel-All_Live-000000?style=flat-square&logo=vercel" alt="Vercel"/>
 
 </td>
 </tr>
 
 <tr><td colspan="2"><br></td></tr>
 
-<!-- Flagship Project 5: VELTECH Hotel -->
+<!-- Flagship 4: GPT-2 Circuit Lab & Tejapriyan-8B -->
 <tr>
 <td width="65%" valign="top">
 
-### 🏨 VELTECH Hotel — Luxury Stay & Hospitality Platform
-A full-stack hotel management and luxury reservation web application designed to streamline guest booking experiences with automated administrative operations.
+### 🧠 GPT-2 Circuit Lab & Tejapriyan-8B Offline LLM
+Deep AI research & private model engineering spanning interpretability and reinforcement learning:
 
-- **Real-Time Booking Flow:** Suite discovery with dynamic occupancy, price, and category filters, interactive date pickers, and automated billing validation.
-- **Security & RBAC:** Secure token-based authentication (JWT) and bcrypt password hashing enforcing role separation between guests and hotel staff.
-- **Operational Admin Portal:** Centralized dashboard for reservation lifecycle management (approvals/cancellations) and live room inventory control.
-- **Tech Stack:** Node.js, Express.js REST API, SQLite / sql.js, JWT, bcrypt, Render Cloud
+- **GPT-2 Circuit Lab:** Reverse-engineers GPT-2-Small's Indirect Object Identification (IOI) circuit via activation patching, path patching, head ablations, and negative-control validation — paired with an interactive Plotly research showcase.
+- **Tejapriyan-8B-GGUF:** Custom 8-billion parameter LLM fine-tuned with GRPO RL for verifiable SQL reasoning and offline execution via Ollama.
 
 🔗 **Links:**
-- 📂 **GitHub Repository:** [TejaPriyan/VeltechHotel](https://github.com/TejaPriyan/VeltechHotel)
-- 🌐 **Live Web Platform:** [veltechhotel.onrender.com](https://veltechhotel.onrender.com/)
+- 🔬 **GPT-2 Circuit Lab:** [Interactive Research Showcase](https://tejapriyan-gpt2-circuit-lab.vercel.app) • [GitHub Repo](https://github.com/TejaPriyan/gpt2-circuit-lab)
+- 🤖 **Tejapriyan-8B Studio:** [Live App](https://tejapriyan-ai-model.vercel.app) • [Repo](https://github.com/TejaPriyan/tejapriyan-ai-model) • [Hugging Face](https://huggingface.co/teja161615/Tejapriyan-8B-GGUF)
 
 </td>
 <td width="35%" valign="top">
 
-<img src="https://img.shields.io/badge/Node.js-REST_API-3C873A?style=flat-square&logo=node.js" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Mechanistic-Interpretability-7c3aed?style=flat-square" alt="Interpretability"/>
 <br>
-<img src="https://img.shields.io/badge/Express-Backend-000000?style=flat-square&logo=express" alt="Express"/>
+<img src="https://img.shields.io/badge/PyTorch_%2B_TransformerLens-GPT--2-EE4C2C?style=flat-square&logo=pytorch" alt="PyTorch"/>
 <br>
-<img src="https://img.shields.io/badge/SQLite-sql.js-003B57?style=flat-square&logo=sqlite" alt="SQLite"/>
+<img src="https://img.shields.io/badge/GRPO_RL-8B_Offline_LLM-10b981?style=flat-square" alt="GRPO"/>
 <br>
-<img src="https://img.shields.io/badge/JWT-Authentication-black?style=flat-square" alt="JWT"/>
-<br>
-<img src="https://img.shields.io/badge/Render-Hosted-46E3B7?style=flat-square" alt="Render"/>
+<img src="https://img.shields.io/badge/Plotly-Interactive_Circuits-3F4F75?style=flat-square" alt="Plotly"/>
 
 </td>
 </tr>
 
 <tr><td colspan="2"><br></td></tr>
 
-<!-- Flagship Project 6: Interactive Experiments (GlitchRoom & WTHFY) -->
+<!-- Flagship 5: THE INFINITE HEIST & PROJECT X -->
 <tr>
 <td width="65%" valign="top">
 
-### 🎮 Creative Web Experiences & Experimental UIs
-A collection of boundary-pushing interactive web experiences exploring shader glitches, horror game mechanics, and playful evasive interaction design:
+### 🎭 THE INFINITE HEIST & 🌍 PROJECT X — 3D Multiplayer & AI World Building
+Next-generation WebGL experiences blending AI orchestration, procedural architecture, and multiplayer networking:
 
-- **GlitchRoom:** An atmospheric puzzle escape room built with glitch visual shaders, procedural audio cues, and cipher decryption mechanics.
-- **The Website That Hides From You (WTHFY):** A playful, evasive web page that actively predicts cursor trajectory and physics-dodges mouse interaction.
-- **Tech Stack:** HTML5, CSS3 Shaders, JavaScript (ES6+), Web Audio API
+- **THE INFINITE HEIST:** Co-op 3D multiplayer museum heist featuring WebRTC spatial proximity voice, Socket.IO room-isolated state sync, procedural heist layouts, an AI Director, and instant Solo Training Mode.
+- **PROJECT X:** AI-powered interactive 3D world-building and real-time Three.js simulation engine with zero-key Demo Mode, NPC dialogue, and live director commands.
 
 🔗 **Links:**
-- 👾 **GlitchRoom:** [Live Demo](https://glitchroom.vercel.app) • [GitHub Repo](https://github.com/TejaPriyan/GlitchRoom)
-- 🏃 **The Website That Hides From You:** [Live Demo](https://websitethathidesfromyou.vercel.app/) • [GitHub Repo](https://github.com/TejaPriyan/the-website-that-hides-from-you)
+- 💎 **THE INFINITE HEIST:** [Play Live](https://tejapriyan-infinite-heist.vercel.app) • [GitHub Repo](https://github.com/TejaPriyan/the-infinite-heist)
+- 🌍 **PROJECT X:** [Launch Live](https://tejapriyan-project-x.vercel.app) • [GitHub Repo](https://github.com/TejaPriyan/project-x)
 
 </td>
 <td width="35%" valign="top">
 
-<img src="https://img.shields.io/badge/Creative_Web-Shaders_%26_Canvas-FF0055?style=flat-square" alt="Creative Web"/>
+<img src="https://img.shields.io/badge/Three.js-WebGL_3D-7c3aed?style=flat-square&logo=threedotjs" alt="Three.js"/>
 <br>
-<img src="https://img.shields.io/badge/Puzzle_Escape-Atmospheric-7c3aed?style=flat-square" alt="Puzzle"/>
+<img src="https://img.shields.io/badge/WebRTC-Proximity_Voice-00DC82?style=flat-square" alt="WebRTC"/>
 <br>
-<img src="https://img.shields.io/badge/Evasive_UI-Physics_Predictive-00F0FF?style=flat-square" alt="Evasive UI"/>
+<img src="https://img.shields.io/badge/Socket.IO-Co--op_Multiplayer-010101?style=flat-square&logo=socketdotio" alt="Socket.IO"/>
 <br>
-<img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=flat-square&logo=vercel" alt="Vercel"/>
+<img src="https://img.shields.io/badge/AI_Director-Procedural_Worlds-F59E0B?style=flat-square" alt="AI Director"/>
 
 </td>
 </tr>
 
 <tr><td colspan="2"><br></td></tr>
 
-<!-- Flagship Project 7: AI-Driven Road Safety System -->
+<!-- Flagship 6: 120Hz WebGL Games & Showrooms -->
 <tr>
 <td width="65%" valign="top">
 
-### 🛡️ AI-Driven Road Safety System (YOLOv8 & ANPR)
-An intelligent real-time computer vision pipeline engineered for automated traffic safety monitoring:
-- **Helmet Detection:** High-speed edge inference detecting two-wheeler riders operating without protective helmets.
-- **Automatic Number Plate Recognition (ANPR):** Real-time optical character recognition (OCR) identifying vehicle registration numbers from live video streams.
-- **Tech Stack:** Python 3, YOLOv8, PyTorch, OpenCV, Deep Learning
+### 🏎️ 120Hz Browser Games & Interactive 3D Worlds
+A curated arcade of custom-engineered 3D racers, anime RPGs, voxel sandboxes, and PBR showrooms — all playable instantly with zero downloads:
 
-🔗 **Links:**
-- 📂 **GitHub Repository:** [TejaPriyan/AI-DRIVEN-ROAD-SAFETY-SYSTEM...](https://github.com/TejaPriyan/AI-DRIVEN-ROAD-SAFETY-SYSTEM-HELMET-DETECTION-AND-NUMBERPLATERECOGNITION-USING-YOLOV8)
+- **SUNRIFT** (`120Hz cel-shaded desert hover-racer`) • **Granite Strikers Veloce24** (`120Hz 3D anime striker arena with Magnus curve physics`)
+- **ANIMEVERSE** (`Cozy 2D Phaser 3 + React anime RPG`) • **Teja Mini World** (`Dual-mode 2D Pixel & 3D Low-Poly sandbox city`)
+- **Ferrari 458 Showroom** (`Three.js WebGL PBR showroom with HDR studio lighting`) • **PLAYVERSE** (`Server-authoritative multiplayer arcade`)
+
+🔗 **Play Live:**
+- 🏜️ [SUNRIFT](https://tejapriyan-sunrift.vercel.app) • ⚽ [Granite Strikers](https://tejapriyan-granite-strikers.vercel.app) • 🌸 [ANIMEVERSE](https://tejapriyan-animeverse.vercel.app)
+- 🏙️ [Teja Mini World](https://tejapriyan-mini-world.vercel.app) • 🏎️ [Ferrari Showroom](https://tejapriyan-ferrari-showroom.vercel.app) • 🕹️ [PLAYVERSE](https://playverse-production.up.railway.app)
 
 </td>
 <td width="35%" valign="top">
 
-<img src="https://img.shields.io/badge/YOLOv8-Edge_Inference-00FFFF?style=flat-square" alt="YOLOv8"/>
+<img src="https://img.shields.io/badge/120Hz-WebGL_Physics-FF0055?style=flat-square" alt="120Hz"/>
 <br>
-<img src="https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C?style=flat-square&logo=pytorch" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/Phaser_3_%2B_Three.js-2D_%26_3D-06b6d4?style=flat-square" alt="Engines"/>
 <br>
-<img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv" alt="OpenCV"/>
-
-</td>
-</tr>
-
-<tr><td colspan="2"><br></td></tr>
-
-<!-- Flagship Project 8: 3D Developer Portfolio -->
-<tr>
-<td width="65%" valign="top">
-
-### 🌐 3D Interactive Developer Portfolio
-An immersive 3D personal universe featuring interactive WebGL geometries, fluid camera controls, and dynamic particle fields:
-- **WebGL & Three.js:** Custom lighting rigs, 3D asset rendering, and interactive floating mesh systems.
-- **Framer Motion:** High-fps micro-interactions, page state transitions, and responsive dark glass aesthetics.
-- **Tech Stack:** Next.js, Three.js, React Three Fiber, Framer Motion, Tailwind CSS
-
-🔗 **Links:**
-- 📂 **GitHub Repositories:** [TejaPriyan/PORTFOLIO](https://github.com/TejaPriyan/PORTFOLIO) & [TejaPriyan/MyPortfolio](https://github.com/TejaPriyan/MyPortfolio)
-- 🌐 **Live 3D Portfolio:** [portfoliotejapriyan.vercel.app](https://portfoliotejapriyan.vercel.app/)
-
-</td>
-<td width="35%" valign="top">
-
-<img src="https://img.shields.io/badge/Three.js-3D_Universe-7c3aed?style=flat-square&logo=threedotjs" alt="Three.js"/>
+<img src="https://img.shields.io/badge/PBR_Lighting-HDR_Showroom-F2A93B?style=flat-square" alt="PBR"/>
 <br>
-<img src="https://img.shields.io/badge/Next.js-React_Framework-000000?style=flat-square&logo=next.js" alt="Next.js"/>
-<br>
-<img src="https://img.shields.io/badge/Framer_Motion-Smooth_Physics-0055FF?style=flat-square" alt="Framer Motion"/>
-<br>
-<img src="https://img.shields.io/badge/Vercel-Hosted-000000?style=flat-square&logo=vercel" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Vercel_%26_Railway-Live-000000?style=flat-square&logo=vercel" alt="Live"/>
 
 </td>
 </tr>
@@ -398,52 +331,113 @@ An immersive 3D personal universe featuring interactive WebGL geometries, fluid 
 
 ---
 
-## 📂 Complete Public Repository Directory
+## 📂 Complete Public Repository Directory (74 Repositories)
 
-Here is the complete directory of all **40 public repositories** across Artificial Intelligence, Web Platforms, Creative Physics, Interactive Games, and Open-Source Tools:
+Every public repository across AI, Web Intelligence, Creative Studios, 3D Games, Privacy Tools, and Full-Stack Platforms — audited, CI-verified, and categorized below:
 
-| # | Repository | Category / Domain | Primary Tech | Direct Links |
+### 🧠 AI, Mechanistic Interpretability & Autonomous Agents (12)
+
+| # | Repository | Description | Stack | Links |
 |:---:|---|---|:---:|:---:|
-| 1 | **[`Trace`](https://github.com/TejaPriyan/Trace)** | 🔍 Website Intelligence, Crawler & Security Auditor | `TypeScript` / `Next.js` | [Repo](https://github.com/TejaPriyan/Trace) • [Live Demo](https://tracewebsite.vercel.app) |
-| 2 | **[`MotionLab`](https://github.com/TejaPriyan/MotionLab)** | ⚡ Kinetic Typography & Matter.js Physics Studio | `JavaScript` / `Matter.js` | [Repo](https://github.com/TejaPriyan/MotionLab) • [Live Demo](https://motionlab1.vercel.app/) |
-| 3 | **[`tejapriyan-ai-model`](https://github.com/TejaPriyan/tejapriyan-ai-model)** | 🧠 Offline Browser & CLI Studio for `Tejapriyan-8B` | `TypeScript` / `React` | [Repo](https://github.com/TejaPriyan/tejapriyan-ai-model) • [Live Demo](https://tejapriyan-ai-model.vercel.app) |
-| 4 | **[`myself-tejapriyan`](https://github.com/TejaPriyan/myself-tejapriyan)** | 🏛️ 3D Digital Sanctuary, Ami AI & Neuroanatomy Simulation | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/myself-tejapriyan) • [Live Demo](https://tejapriyan.github.io/myself-tejapriyan/) |
-| 5 | **[`TejapriyanAI`](https://github.com/TejaPriyan/TejapriyanAI)** | ⚡ Multimodal AI Chat, Workspace & Streaming Studio | `TypeScript` / `Next.js` | [Repo](https://github.com/TejaPriyan/TejapriyanAI) • [Live Demo](https://tejapriyan-ai.vercel.app) |
-| 6 | **[`VeltechHotel`](https://github.com/TejaPriyan/VeltechHotel)** | 🏨 Luxury Hotel Reservation & Management System (JWT/RBAC) | `Node.js` / `SQLite` | [Repo](https://github.com/TejaPriyan/VeltechHotel) • [Live Demo](https://veltechhotel.onrender.com/) |
-| 7 | **[`GlitchRoom`](https://github.com/TejaPriyan/GlitchRoom)** | 👾 Horror-Puzzle Glitch Escape Room Web Experience | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/GlitchRoom) • [Live Demo](https://glitchroom.vercel.app) |
-| 8 | **[`the-website-that-hides-from-you`](https://github.com/TejaPriyan/the-website-that-hides-from-you)** | 🏃 Predictive Physics Evasive UI Experiment | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/the-website-that-hides-from-you) • [Live Demo](https://websitethathidesfromyou.vercel.app/) |
-| 9 | **[`AI-DRIVEN-ROAD-SAFETY...`](https://github.com/TejaPriyan/AI-DRIVEN-ROAD-SAFETY-SYSTEM-HELMET-DETECTION-AND-NUMBERPLATERECOGNITION-USING-YOLOV8)** | 🛡️ Real-Time Helmet Detection & ANPR Vehicle System | `Python` / `YOLOv8` | [Repo](https://github.com/TejaPriyan/AI-DRIVEN-ROAD-SAFETY-SYSTEM-HELMET-DETECTION-AND-NUMBERPLATERECOGNITION-USING-YOLOV8) |
-| 10 | **[`PORTFOLIO`](https://github.com/TejaPriyan/PORTFOLIO)** | 🌐 Flagship 3D Developer Portfolio Universe | `Next.js` / `Three.js` | [Repo](https://github.com/TejaPriyan/PORTFOLIO) • [Live Demo](https://portfoliotejapriyan.vercel.app/) |
-| 11 | **[`MyPortfolio`](https://github.com/TejaPriyan/MyPortfolio)** | 🎨 Cyber-Glass Portfolio & Project Showcase | `HTML` / `Tailwind CSS` | [Repo](https://github.com/TejaPriyan/MyPortfolio) • [Live Demo](https://tejapriyan-portfolio.vercel.app/) |
-| 12 | **[`Teja-Ai-Assistant`](https://github.com/TejaPriyan/Teja-Ai-Assistant)** | 🎙️ Voice & Chat Intelligent Personal Assistant | `TypeScript` / `Next.js` | [Repo](https://github.com/TejaPriyan/Teja-Ai-Assistant) • [Live Demo](https://tejaassistant.vercel.app) |
-| 13 | **[`TejaX`](https://github.com/TejaPriyan/TejaX)** | ⚡ Multi-Agent Pixel Lab & AI Simulation Platform | `TypeScript` / `Python` | [Repo](https://github.com/TejaPriyan/TejaX) • [Live Demo](https://tejax.vercel.app) |
-| 14 | **[`Popsel`](https://github.com/TejaPriyan/Popsel)** | 🫧 Pixel Reveal Studio with 60 FPS Video & GIF Export | `HTML5 Canvas` / `JS` | [Repo](https://github.com/TejaPriyan/Popsel) • [Live Demo](https://popsel.vercel.app) |
-| 15 | **[`Nexora`](https://github.com/TejaPriyan/Nexora)** | 🤖 Modular Python AI Runtime & Sandbox Framework | `Python` | [Repo](https://github.com/TejaPriyan/Nexora) |
-| 16 | **[`Sureband`](https://github.com/TejaPriyan/Sureband)** | 📊 Distribution-Free Statistical Coverage Guarantees | `Python` | [Repo](https://github.com/TejaPriyan/Sureband) |
-| 17 | **[`Gamehub`](https://github.com/TejaPriyan/Gamehub)** | 🎮 Cyberpunk Gaming World & Custom Player Cards | `TypeScript` / `Astro` | [Repo](https://github.com/TejaPriyan/Gamehub) • [Live Demo](https://tejapriyan.github.io/Gamehub/) |
-| 18 | **[`TejaGamehub`](https://github.com/TejaPriyan/TejaGamehub)** | 🕹️ 15 Cyberpunk Arcade Games & 3D Wave Arena | `HTML5 Canvas` / `JS` | [Repo](https://github.com/TejaPriyan/TejaGamehub) • [Live Demo](https://tejapriyan.github.io/TejaGamehub/) |
-| 19 | **[`Task-Management-Website`](https://github.com/TejaPriyan/Task-Management-Website)** | 📋 Hackathon Productivity Board (TaskY) | `JavaScript` / `HTML` | [Repo](https://github.com/TejaPriyan/Task-Management-Website) • [Live Demo](https://tejapriyan.github.io/Task-Management-Website/) |
-| 20 | **[`neon-readme`](https://github.com/TejaPriyan/neon-readme)** | 📦 Published NPM CLI Utility for Cyber-Neon Profile Badges | `JavaScript` / `NPM` | [Repo](https://github.com/TejaPriyan/neon-readme) • [Live Demo](https://tejapriyan.github.io/neon-readme/) • [NPM](https://www.npmjs.com/package/neon-readme) |
-| 21 | **[`Showreel`](https://github.com/TejaPriyan/Showreel)** | 🎬 Interactive Developer Showreel & Video Reel Exporter | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Showreel) • [Live Demo](https://tejapriyan.github.io/Showreel/) |
-| 22 | **[`Typecraft`](https://github.com/TejaPriyan/Typecraft)** | ⌨️ 3D Kinetic Typography & WebGL Motion Studio | `HTML5` / `Three.js` | [Repo](https://github.com/TejaPriyan/Typecraft) • [Live Demo](https://typecraft1.vercel.app/) |
-| 23 | **[`AudioVault`](https://github.com/TejaPriyan/AudioVault)** | 🔊 Zero-Knowledge Audio Steganography & AES-256-GCM Studio | `HTML` / `TypeScript` | [Repo](https://github.com/TejaPriyan/AudioVault) • [Live Demo](https://tejapriyan.github.io/AudioVault/) |
-| 24 | **[`StegoReveal`](https://github.com/TejaPriyan/StegoReveal)** | 🔍 Zero-Knowledge Steganography Message Extractor & Decryptor | `HTML` / `Web Crypto` | [Repo](https://github.com/TejaPriyan/StegoReveal) • [Live Demo](https://stegoreveal.vercel.app) |
-| 25 | **[`StegoShare`](https://github.com/TejaPriyan/StegoShare)** | 🔐 Client-Side Image Steganography Encoder & Password Protection | `HTML` / `TypeScript` | [Repo](https://github.com/TejaPriyan/StegoShare) • [Live Demo](https://stegoshare-six.vercel.app) |
-| 26 | **[`Hopkey`](https://github.com/TejaPriyan/Hopkey)** | ⚡ Peer-to-Peer WebRTC & Animated Fountain-QR File Transfer | `TypeScript` / `React` | [Repo](https://github.com/TejaPriyan/Hopkey) • [Live Demo](https://hopkey.vercel.app) |
-| 27 | **[`TEJAX-Kart`](https://github.com/TejaPriyan/TEJAX-Kart)** | 🏎️ 3D Browser Kart Racing Game & LAN Multiplayer Server | `HTML` / `Three.js` | [Repo](https://github.com/TejaPriyan/TEJAX-Kart) • [Live Demo](https://tejax-kart.vercel.app) |
-| 28 | **[`REACT`](https://github.com/TejaPriyan/REACT)** | 🎵 Reactive Audio Visualizer & Canvas Studio Exporter | `HTML5 Canvas` / `JS` | [Repo](https://github.com/TejaPriyan/REACT) • [Live Demo](https://reactsound.vercel.app/) |
-| 29 | **[`Reality-Engine`](https://github.com/TejaPriyan/Reality-Engine)** | 🌍 Offline-First Interactive World Simulation Engine | `HTML` / `Python` | [Repo](https://github.com/TejaPriyan/Reality-Engine) • [Live Demo](https://tejapriyan.github.io/Reality-Engine/) |
-| 30 | **[`Veltra-Track`](https://github.com/TejaPriyan/Veltra-Track)** | 📊 Personal Analytics & Habit Tracking PWA | `HTML` / `Service Worker` | [Repo](https://github.com/TejaPriyan/Veltra-Track) • [Live Demo](https://veltratrack.vercel.app/) |
-| 31 | **[`My-Little-Pet`](https://github.com/TejaPriyan/My-Little-Pet)** | 🐾 Desktop Companion Application & Official Download Portal | `Python` / `Pygame` | [Repo](https://github.com/TejaPriyan/My-Little-Pet) • [Website](https://tejapriyan.github.io/My-Little-Pet/) |
-| 32 | **[`TejaPriyan-House`](https://github.com/TejaPriyan/TejaPriyan-House)** | 🏠 Interactive 3D House Tour & Portfolio World | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/TejaPriyan-House) • [Live Demo](https://tejapriyan.github.io/TejaPriyan-House) |
-| 33 | **[`Teja-Imapct`](https://github.com/TejaPriyan/Teja-Imapct)** | 🎮 3D Action RPG WebGL Game Portal & Unity Build | `C#` / `Unity WebGL` | [Repo](https://github.com/TejaPriyan/Teja-Imapct) • [Play WebGL](https://tejapriyan.github.io/Teja-Imapct/) |
-| 34 | **[`FLUFFY`](https://github.com/TejaPriyan/FLUFFY)** | 🌸 Interactive Cozy Web Experience | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/FLUFFY) • [Live Demo](https://tejapriyan.github.io/FLUFFY/) |
-| 35 | **[`PORTAL`](https://github.com/TejaPriyan/PORTAL)** | 🌀 Interactive Portal Web Experience | `HTML` / `CSS` | [Repo](https://github.com/TejaPriyan/PORTAL) |
-| 36 | **[`TerminalPet`](https://github.com/TejaPriyan/TerminalPet)** | 🐢 Terminal Virtual Pet CLI Companion | `Python` | [Repo](https://github.com/TejaPriyan/TerminalPet) |
-| 37 | **[`TejaPriyan`](https://github.com/TejaPriyan/TejaPriyan)** | ⚙️ GitHub Profile Repository & Automated Snake Workflow | `Markdown` / `YAML` | [Repo](https://github.com/TejaPriyan/TejaPriyan) |
-| 38 | **[`TestingAI`](https://github.com/TejaPriyan/TestingAI)** | 🧪 Placeholder Repository | `—` | [Repo](https://github.com/TejaPriyan/TestingAI) |
-| 39 | **[`VYRON`](https://github.com/TejaPriyan/VYRON)** | 🚧 Placeholder Repository | `—` | [Repo](https://github.com/TejaPriyan/VYRON) |
-| 40 | **[`desktop-tutorial`](https://github.com/TejaPriyan/desktop-tutorial)** | 📖 GitHub Desktop Starter Sandbox Repository | `Markdown` | [Repo](https://github.com/TejaPriyan/desktop-tutorial) |
+| 1 | **[`agent-ready`](https://github.com/TejaPriyan/agent-ready)** | Deterministic 8-category website audit for AI agent readiness (`llms.txt`, `agents.txt`, MCP) | `Next.js 16` / `TS` | [Repo](https://github.com/TejaPriyan/agent-ready) • [Live](https://tejapriyan-agent-ready.vercel.app) |
+| 2 | **[`gpt2-circuit-lab`](https://github.com/TejaPriyan/gpt2-circuit-lab)** | Mechanistic interpretability lab reverse-engineering the GPT-2-Small IOI circuit | `Python` / `PyTorch` | [Repo](https://github.com/TejaPriyan/gpt2-circuit-lab) • [Live](https://tejapriyan-gpt2-circuit-lab.vercel.app) |
+| 3 | **[`project-x`](https://github.com/TejaPriyan/project-x)** | AI-powered interactive 3D world-building & real-time Three.js simulation platform | `Next.js` / `Three.js` | [Repo](https://github.com/TejaPriyan/project-x) • [Live](https://tejapriyan-project-x.vercel.app) |
+| 4 | **[`tejapriyan-ai-model`](https://github.com/TejaPriyan/tejapriyan-ai-model)** | Personal 8B AI model (`Tejapriyan-8B-GGUF`, GRPO RL) & interactive offline studio | `TypeScript` / `Ollama` | [Repo](https://github.com/TejaPriyan/tejapriyan-ai-model) • [Live](https://tejapriyan-ai-model.vercel.app) |
+| 5 | **[`TejapriyanAI`](https://github.com/TejaPriyan/TejapriyanAI)** | Multimodal AI intelligence platform & streaming developer workspace | `TypeScript` / `Next.js` | [Repo](https://github.com/TejaPriyan/TejapriyanAI) • [Live](https://tejapriyan-ai.vercel.app) |
+| 6 | **[`Teja-Ai-Assistant`](https://github.com/TejaPriyan/Teja-Ai-Assistant)** | Voice and chat personal AI assistant built with React 19 & TypeScript | `TypeScript` / `React` | [Repo](https://github.com/TejaPriyan/Teja-Ai-Assistant) • [Live](https://tejaassistant.vercel.app) |
+| 7 | **[`TejaX`](https://github.com/TejaPriyan/TejaX)** | Multi-model benchmarking, pixel lab & autonomous agent experimentation | `TypeScript` / `Python` | [Repo](https://github.com/TejaPriyan/TejaX) • [Live](https://tejax.vercel.app) |
+| 8 | **[`AI-DRIVEN-ROAD-SAFETY...`](https://github.com/TejaPriyan/AI-DRIVEN-ROAD-SAFETY-SYSTEM-HELMET-DETECTION-AND-NUMBERPLATERECOGNITION-USING-YOLOV8)** | Real-time YOLOv8 helmet violation detection & ANPR license plate recognition | `Python` / `YOLOv8` | [Repo](https://github.com/TejaPriyan/AI-DRIVEN-ROAD-SAFETY-SYSTEM-HELMET-DETECTION-AND-NUMBERPLATERECOGNITION-USING-YOLOV8) |
+| 9 | **[`Nexora`](https://github.com/TejaPriyan/Nexora)** | Open-source modular AI runtime & sandbox execution framework for Python | `Python` | [Repo](https://github.com/TejaPriyan/Nexora) |
+| 10 | **[`Sureband`](https://github.com/TejaPriyan/Sureband)** | Distribution-free statistical coverage guarantees for decision models | `Python` | [Repo](https://github.com/TejaPriyan/Sureband) |
+| 11 | **[`Reality-Engine`](https://github.com/TejaPriyan/Reality-Engine)** | Offline-first interactive world simulation and economic modeling platform | `HTML` / `Python` | [Repo](https://github.com/TejaPriyan/Reality-Engine) • [Live](https://tejapriyan.github.io/Reality-Engine/) |
+| 12 | **[`TestingAI`](https://github.com/TejaPriyan/TestingAI)** | Experimental LLM prompt testing & fine-tuning benchmark sandbox | `Markdown` | [Repo](https://github.com/TejaPriyan/TestingAI) |
+
+### 🛡️ Web Intelligence, Forensics, Security & Dev Tools (9)
+
+| # | Repository | Description | Stack | Links |
+|:---:|---|---|:---:|:---:|
+| 13 | **[`is-this-real`](https://github.com/TejaPriyan/is-this-real)** | 100% client-side C2PA Content Credentials image provenance verifier (WASM) | `TypeScript` / `WASM` | [Repo](https://github.com/TejaPriyan/is-this-real) • [Live](https://is-this-real-c2pa.vercel.app) |
+| 14 | **[`Trace`](https://github.com/TejaPriyan/Trace)** | The X-ray for the Web — recursive site crawler, graph visualizer & CSP auditor | `TypeScript` / `Next.js` | [Repo](https://github.com/TejaPriyan/Trace) • [Live](https://tracewebsite.vercel.app) |
+| 15 | **[`World-Trace`](https://github.com/TejaPriyan/World-Trace)** | Global live intelligence atlas uniting public cameras, aircraft, ships & telemetry | `TypeScript` / `Next.js` | [Repo](https://github.com/TejaPriyan/World-Trace) • [Live](https://world-trace.vercel.app) |
+| 16 | **[`VYRON`](https://github.com/TejaPriyan/VYRON)** | The Living Map of Technology — provenance-first interactive tech ecosystem map | `Python` / `Web` | [Repo](https://github.com/TejaPriyan/VYRON) • [Live](https://vyronmap.vercel.app) |
+| 17 | **[`Hopkey`](https://github.com/TejaPriyan/Hopkey)** | Privacy-first peer-to-peer WebRTC & animated fountain-QR file/text transfer | `TypeScript` / `WebRTC` | [Repo](https://github.com/TejaPriyan/Hopkey) • [Live](https://hopkey.vercel.app) |
+| 18 | **[`AudioVault`](https://github.com/TejaPriyan/AudioVault)** | Zero-knowledge 16-bit PCM WAV audio steganography & AES-256-GCM studio | `HTML` / `Web Crypto` | [Repo](https://github.com/TejaPriyan/AudioVault) • [Live](https://tejapriyan.github.io/AudioVault/) |
+| 19 | **[`StegoShare`](https://github.com/TejaPriyan/StegoShare)** | Two-way zero-knowledge client-side image steganography & AES-256-GCM encoder | `HTML` / `Web Crypto` | [Repo](https://github.com/TejaPriyan/StegoShare) • [Live](https://stegoshare-six.vercel.app) |
+| 20 | **[`StegoReveal`](https://github.com/TejaPriyan/StegoReveal)** | Standalone zero-knowledge in-browser steganography extractor & decryptor | `HTML` / `Web Crypto` | [Repo](https://github.com/TejaPriyan/StegoReveal) • [Live](https://stegoreveal.vercel.app) |
+| 21 | **[`tejax-publisher`](https://github.com/TejaPriyan/tejax-publisher)** | Local-first Next.js command center for GitHub/Vercel release & repo publishing | `Next.js` / `TS` | [Repo](https://github.com/TejaPriyan/tejax-publisher) |
+
+### 🎬 Creative Video, Audio, Motion & Visual Studios (16)
+
+| # | Repository | Description | Stack | Links |
+|:---:|---|---|:---:|:---:|
+| 22 | **[`motionmint-studio`](https://github.com/TejaPriyan/motionmint-studio)** | 100% browser-based multi-track video editor with 15 editable motion templates | `TypeScript` / `React` | [Repo](https://github.com/TejaPriyan/motionmint-studio) • [Live](https://motionmint-studio-rho.vercel.app) |
+| 23 | **[`ai-green-screen-video-editor`](https://github.com/TejaPriyan/ai-green-screen-video-editor)** | ChromaForge — real-time WebGL AI green-screen studio with 15+ virtual scenes | `Next.js 16` / `WebGL` | [Repo](https://github.com/TejaPriyan/ai-green-screen-video-editor) • [Live](https://tejapriyan-green-screen-studio.vercel.app) |
+| 24 | **[`ascii-motion-studio`](https://github.com/TejaPriyan/ascii-motion-studio)** | Local zero-upload photo & video to animated colorful ASCII art studio | `TypeScript` / `Vite 8` | [Repo](https://github.com/TejaPriyan/ascii-motion-studio) • [Live](https://tejapriyan-ascii-motion.vercel.app) |
+| 25 | **[`tejax-cinematic-engine`](https://github.com/TejaPriyan/tejax-cinematic-engine)** | Next.js 16 real-time broadcast reel studio with voiceover & SRT caption deck | `Next.js 16` / `TS` | [Repo](https://github.com/TejaPriyan/tejax-cinematic-engine) • [Live](https://tejapriyan-cinematic-engine.vercel.app) |
+| 26 | **[`gpt-astra-motion-graphics-reel`](https://github.com/TejaPriyan/gpt-astra-motion-graphics-reel)** | 60fps interactive TypeScript & Canvas kinetic typography motion-graphics reel | `TypeScript` / `Canvas` | [Repo](https://github.com/TejaPriyan/gpt-astra-motion-graphics-reel) • [Live](https://tejapriyan-gpt-astra-reel.vercel.app) |
+| 27 | **[`profile-animation-studio`](https://github.com/TejaPriyan/profile-animation-studio)** | Python procedural 3D ASCII, wireframe & cinematic drone GIF/MP4 studio | `Python` / `Showcase` | [Repo](https://github.com/TejaPriyan/profile-animation-studio) • [Live](https://tejapriyan-profile-animation.vercel.app) |
+| 28 | **[`Tex-Clip`](https://github.com/TejaPriyan/Tex-Clip)** | AI-powered YouTube & long-form video clipping studio for 9:16 vertical shorts | `Python` / `React` | [Repo](https://github.com/TejaPriyan/Tex-Clip) • [Live](https://texclip.vercel.app/) |
+| 29 | **[`MotionLab`](https://github.com/TejaPriyan/MotionLab)** | Interactive kinetic typography & Matter.js physics laboratory with Web Audio | `Canvas` / `Matter.js` | [Repo](https://github.com/TejaPriyan/MotionLab) • [Live](https://motionlab1.vercel.app/) |
+| 30 | **[`Typecraft`](https://github.com/TejaPriyan/Typecraft)** | 3D kinetic typography and WebGL physics motion laboratory | `HTML5` / `Three.js` | [Repo](https://github.com/TejaPriyan/Typecraft) • [Live](https://typecraft1.vercel.app/) |
+| 31 | **[`Audnexa`](https://github.com/TejaPriyan/Audnexa)** | Privacy-first browser audio studio with backing track FX & WSOLA tempo control | `HTML` / `Web Audio` | [Repo](https://github.com/TejaPriyan/Audnexa) • [Live](https://tejapriyan.github.io/Audnexa/) |
+| 32 | **[`REACT`](https://github.com/TejaPriyan/REACT)** | Audio-reactive 3D visualizer & motion design canvas exporter | `HTML5` / `Web Audio` | [Repo](https://github.com/TejaPriyan/REACT) • [Live](https://reactsound.vercel.app/) |
+| 33 | **[`PixelBoom`](https://github.com/TejaPriyan/PixelBoom)** | Zero-dependency local browser photo editor with 11 inbuilt image engines | `HTML` / `Canvas` | [Repo](https://github.com/TejaPriyan/PixelBoom) • [Live](https://pixelboom1.vercel.app) |
+| 34 | **[`INK-FLOW`](https://github.com/TejaPriyan/INK-FLOW)** | Watch uploaded images draw themselves across 6 artistic procedural stroke modes | `JavaScript` / `Vite 8` | [Repo](https://github.com/TejaPriyan/INK-FLOW) • [Live](https://inkflowdraw.vercel.app) |
+| 35 | **[`Popsel`](https://github.com/TejaPriyan/Popsel)** | Interactive pixel reveal studio with 60 FPS video & GIF export | `HTML5 Canvas` | [Repo](https://github.com/TejaPriyan/Popsel) • [Live](https://popsel.vercel.app) |
+| 36 | **[`Showreel`](https://github.com/TejaPriyan/Showreel)** | Interactive dual showreel & procedural 3D motion design exporter | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Showreel) • [Live](https://tejapriyan.github.io/Showreel/) |
+| 37 | **[`teja-priyan-showreel`](https://github.com/TejaPriyan/teja-priyan-showreel)** | Programmatic 1080×1920 vertical product launch reels built with Remotion 4 | `Remotion 4` / `TS` | [Repo](https://github.com/TejaPriyan/teja-priyan-showreel) |
+
+### 🎮 3D Worlds, Multiplayer Arenas & Browser/Mobile Games (20)
+
+| # | Repository | Description | Stack | Links |
+|:---:|---|---|:---:|:---:|
+| 38 | **[`the-infinite-heist`](https://github.com/TejaPriyan/the-infinite-heist)** | Co-op 3D multiplayer heist with WebRTC proximity voice, AI Director & Solo Mode | `Three.js` / `Socket.IO` | [Repo](https://github.com/TejaPriyan/the-infinite-heist) • [Play](https://tejapriyan-infinite-heist.vercel.app) |
+| 39 | **[`PLAYVERSE`](https://github.com/TejaPriyan/PLAYVERSE)** | Real-time server-authoritative multiplayer browser gaming platform | `TypeScript` / `WS` | [Repo](https://github.com/TejaPriyan/PLAYVERSE) • [Play](https://playverse-production.up.railway.app) |
+| 40 | **[`sunrift`](https://github.com/TejaPriyan/sunrift)** | Cel-shaded 120Hz 3D Three.js desert hover-racer built around altitude boost physics | `TypeScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/sunrift) • [Play](https://tejapriyan-sunrift.vercel.app) |
+| 41 | **[`granite-strikers-veloce24`](https://github.com/TejaPriyan/granite-strikers-veloce24)** | 120Hz Three.js + React 3D anime striker arena with Magnus curve-spin physics | `React` / `Three.js` | [Repo](https://github.com/TejaPriyan/granite-strikers-veloce24) • [Play](https://tejapriyan-granite-strikers.vercel.app) |
+| 42 | **[`animeverse`](https://github.com/TejaPriyan/animeverse)** | Cozy 2D browser anime RPG built with Phaser 3, React, and TypeScript | `Phaser 3` / `TS` | [Repo](https://github.com/TejaPriyan/animeverse) • [Play](https://tejapriyan-animeverse.vercel.app) |
+| 43 | **[`teja-mini-world`](https://github.com/TejaPriyan/teja-mini-world)** | Dual-mode 2D Pixel & 3D Low-Poly Three.js browser sandbox city | `Three.js` / `Vite 7` | [Repo](https://github.com/TejaPriyan/teja-mini-world) • [Play](https://tejapriyan-mini-world.vercel.app) |
+| 44 | **[`ferrari-showroom`](https://github.com/TejaPriyan/ferrari-showroom)** | Interactive Three.js WebGL PBR Ferrari 458 Italia 3D showroom with HDR lighting | `Three.js` / `WebGL` | [Repo](https://github.com/TejaPriyan/ferrari-showroom) • [Live](https://tejapriyan-ferrari-showroom.vercel.app) |
+| 45 | **[`REALCRAFT`](https://github.com/TejaPriyan/REALCRAFT)** | 4K 3D browser voxel adventure & open-world sandbox powered by Three.js | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/REALCRAFT) • [Play](https://realcraft-kappa.vercel.app) |
+| 46 | **[`BRICKVERSE`](https://github.com/TejaPriyan/BRICKVERSE)** | Free 3D toy-brick open-world browser builder built with Vite 8 & Three.js | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/BRICKVERSE) • [Play](https://brickverse-three.vercel.app) |
+| 47 | **[`TEJAX-Bike-Race`](https://github.com/TejaPriyan/TEJAX-Bike-Race)** | 3D neon superbike arcade racer built with React Three Fiber & Three.js | `TypeScript` / `R3F` | [Repo](https://github.com/TejaPriyan/TEJAX-Bike-Race) • [Play](https://tejax-bike-race.vercel.app) |
+| 48 | **[`TEJAX-Kart`](https://github.com/TejaPriyan/TEJAX-Kart)** | Apex Protocol — Three.js 3D browser arcade combat kart racer & LAN server | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/TEJAX-Kart) • [Play](https://tejax-kart.vercel.app) |
+| 49 | **[`Trail-Rider`](https://github.com/TejaPriyan/Trail-Rider)** | Endless downhill mountain-bike runner built with Three.js ES modules | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Trail-Rider) • [Play](https://trailrider-xi.vercel.app) |
+| 50 | **[`Night-Stalker`](https://github.com/TejaPriyan/Night-Stalker)** | VX-99 Nightstalker — 3D WebGL aerial pursuit & gunship combat game | `JavaScript` / `WebGL` | [Repo](https://github.com/TejaPriyan/Night-Stalker) • [Play](https://tejapriyan.github.io/Night-Stalker/) |
+| 51 | **[`Santa-Workshop`](https://github.com/TejaPriyan/Santa-Workshop)** | Interactive 3D Three.js voxel North Pole workshop simulation | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Santa-Workshop) • [Live](https://santaworkshop.vercel.app) |
+| 52 | **[`Follower-City`](https://github.com/TejaPriyan/Follower-City)** | Roblox 3D city + Supabase schema & admin dashboard where followers get buildings | `Lua` / `Supabase` | [Repo](https://github.com/TejaPriyan/Follower-City) • [Live](https://followercity.vercel.app) |
+| 53 | **[`Teja-Imapct`](https://github.com/TejaPriyan/Teja-Imapct)** | Teja's Impact v0.7 (Aetherfall) — Unity 3D action-RPG prototype & WebGL build | `C#` / `Unity WebGL` | [Repo](https://github.com/TejaPriyan/Teja-Imapct) • [Play](https://tejapriyan.github.io/Teja-Imapct/) |
+| 54 | **[`Gamehub`](https://github.com/TejaPriyan/Gamehub)** | Cyberpunk gaming world with custom player cards and live arenas | `TypeScript` / `Astro` | [Repo](https://github.com/TejaPriyan/Gamehub) • [Live](https://tejapriyan.github.io/Gamehub/) |
+| 55 | **[`TejaGamehub`](https://github.com/TejaPriyan/TejaGamehub)** | 15 cyberpunk retro arcade browser mini-games & 3D wave arena | `HTML5 Canvas` | [Repo](https://github.com/TejaPriyan/TejaGamehub) • [Live](https://tejapriyan.github.io/TejaGamehub/) |
+| 56 | **[`GlitchRoom`](https://github.com/TejaPriyan/GlitchRoom)** | Atmospheric psychological glitch puzzle & surreal escape room | `HTML` / `Shaders` | [Repo](https://github.com/TejaPriyan/GlitchRoom) • [Play](https://glitchroom.vercel.app) |
+| 57 | **[`tp-world`](https://github.com/TejaPriyan/tp-world)** | Vintage-styled Android Kotlin & Jetpack Compose multi-game mobile arcade | `Kotlin` / `Compose` | [Repo](https://github.com/TejaPriyan/tp-world) |
+
+### 🌐 Interactive Experiences, Companions & Portfolios (11)
+
+| # | Repository | Description | Stack | Links |
+|:---:|---|---|:---:|:---:|
+| 58 | **[`PORTFOLIO`](https://github.com/TejaPriyan/PORTFOLIO)** | Flagship 3D developer portfolio universe built with Next.js & Three.js | `Next.js` / `Three.js` | [Repo](https://github.com/TejaPriyan/PORTFOLIO) • [Live](https://portfoliotejapriyan.vercel.app/) |
+| 59 | **[`MyPortfolio`](https://github.com/TejaPriyan/MyPortfolio)** | Cyber-glass developer portfolio & interactive project showcase | `HTML` / `Tailwind` | [Repo](https://github.com/TejaPriyan/MyPortfolio) • [Live](https://tejapriyan-portfolio.vercel.app/) |
+| 60 | **[`myself-tejapriyan`](https://github.com/TejaPriyan/myself-tejapriyan)** | Glass-Tech Sanctuary — 3D neuroanatomy, Ami AI & multiplayer mini-games | `Three.js` / `Socket.IO` | [Repo](https://github.com/TejaPriyan/myself-tejapriyan) • [Live](https://tejapriyan.github.io/myself-tejapriyan/) |
+| 61 | **[`TejaPriyan-House`](https://github.com/TejaPriyan/TejaPriyan-House)** | Interactive 3D portfolio house built with React Three Fiber | `JavaScript` / `R3F` | [Repo](https://github.com/TejaPriyan/TejaPriyan-House) • [Live](https://tejapriyan.github.io/TejaPriyan-House) |
+| 62 | **[`PORTAL`](https://github.com/TejaPriyan/PORTAL)** | Interactive 3D WebGL portal & digital space gateway | `HTML` / `WebGL` | [Repo](https://github.com/TejaPriyan/PORTAL) • [Live](https://tejapriyan-portal.vercel.app) |
+| 63 | **[`the-website-that-hides-from-you`](https://github.com/TejaPriyan/the-website-that-hides-from-you)** | Sentient evasive web art that predicts cursor trajectory and physics-dodges | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/the-website-that-hides-from-you) • [Live](https://websitethathidesfromyou.vercel.app/) |
+| 64 | **[`My-Little-Pet`](https://github.com/TejaPriyan/My-Little-Pet)** | Desktop virtual pet game (Python/Pygame) paired with official web portal | `Python` / `Pygame` | [Repo](https://github.com/TejaPriyan/My-Little-Pet) • [Website](https://www.mylittlepet.in) |
+| 65 | **[`FLUFFY`](https://github.com/TejaPriyan/FLUFFY)** | Interactive real-time 3D furry virtual companion web app | `HTML` / `WebGL` | [Repo](https://github.com/TejaPriyan/FLUFFY) • [Live](https://tejapriyan.github.io/FLUFFY/) |
+| 66 | **[`TerminalPet`](https://github.com/TejaPriyan/TerminalPet)** | Retro terminal virtual pet CLI companion | `Python` | [Repo](https://github.com/TejaPriyan/TerminalPet) |
+| 67 | **[`DecoMyWall`](https://github.com/TejaPriyan/DecoMyWall)** | Yearwoven — 2026 Memory Walls, Wish Trees & Cozy Digital Gift Houses | `TypeScript` | [Repo](https://github.com/TejaPriyan/DecoMyWall) • [Live](https://decomywall.mylittlepet.in) |
+| 68 | **[`LOVELIT`](https://github.com/TejaPriyan/LOVELIT)** | Personalized digital gift creator with animated letters & interactive keepsakes | `TypeScript` | [Repo](https://github.com/TejaPriyan/LOVELIT) • [Live](https://lovelit.up.railway.app) |
+
+### ⚡ Full-Stack Platforms, Productivity & Open-Source Utilities (6)
+
+| # | Repository | Description | Stack | Links |
+|:---:|---|---|:---:|:---:|
+| 69 | **[`VeltechHotel`](https://github.com/TejaPriyan/VeltechHotel)** | Full-stack luxury hotel reservation & RBAC admin platform (JWT + SQLite) | `Node.js` / `SQLite` | [Repo](https://github.com/TejaPriyan/VeltechHotel) • [Live](https://veltechhotel.onrender.com/) |
+| 70 | **[`Veltra-Track`](https://github.com/TejaPriyan/Veltra-Track)** | Real-time personal analytics & habit-tracking Progressive Web App | `HTML` / `PWA` | [Repo](https://github.com/TejaPriyan/Veltra-Track) • [Live](https://veltratrack.vercel.app/) |
+| 71 | **[`Task-Management-Website`](https://github.com/TejaPriyan/Task-Management-Website)** | TaskY — clean hackathon productivity & task management board | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/Task-Management-Website) • [Live](https://tejapriyan.github.io/Task-Management-Website/) |
+| 72 | **[`neon-readme`](https://github.com/TejaPriyan/neon-readme)** | Published NPM CLI utility for generating cyber-neon GitHub profile badges | `JavaScript` / `NPM` | [Repo](https://github.com/TejaPriyan/neon-readme) • [NPM](https://www.npmjs.com/package/neon-readme) |
+| 73 | **[`TejaPriyan`](https://github.com/TejaPriyan/TejaPriyan)** | GitHub profile repository & automated contribution snake workflow | `Markdown` / `Actions` | [Repo](https://github.com/TejaPriyan/TejaPriyan) |
+| 74 | **[`desktop-tutorial`](https://github.com/TejaPriyan/desktop-tutorial)** | GitHub Desktop starter tutorial repository | `Markdown` | [Repo](https://github.com/TejaPriyan/desktop-tutorial) |
 
 ---
 
@@ -520,6 +514,10 @@ Here is the complete directory of all **40 public repositories** across Artifici
 &nbsp;
 <a href="https://tracewebsite.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/TRACE-Platform-00F0FF?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1117" alt="TRACE"/>
+</a>
+&nbsp;
+<a href="https://tejapriyan-agent-ready.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/AGENT_READY-Live-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="AGENT READY"/>
 </a>
 &nbsp;
 <a href="https://huggingface.co/teja161615" target="_blank">
