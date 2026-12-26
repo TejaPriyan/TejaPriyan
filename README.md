@@ -7,7 +7,7 @@
 
 <!-- Typing SVG Animation -->
 <a href="https://github.com/TejaPriyan">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=780&lines=Creator+of+Trace+%26+AGENT+READY+%E2%80%94+Web+%26+AI+Auditing;Media+Forensics+(C2PA)+%26+Real-Time+WebGL+Video+Studios;GPT-2+Circuit+Interpretability+%26+Tejapriyan-8B+(GRPO+RL);3D+Multiplayer+Worlds+(Three.js+%2B+WebRTC+%2B+Phaser+3);74+Public+Open-Source+Repos+%E2%80%A2+Zero-Vuln+CI+Verified" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=780&lines=Creator+of+Trace+%26+AGENT+READY+%E2%80%94+Web+%26+AI+Auditing;Media+Forensics+(C2PA)+%26+Real-Time+WebGL+Video+Studios;GPT-2+Circuit+Interpretability+%26+Tejapriyan-8B+(GRPO+RL);3D+Multiplayer+Worlds+(Three.js+%2B+WebRTC+%2B+Phaser+3);75+Public+Open-Source+Repos+%E2%80%A2+Zero-Vuln+CI+Verified" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -22,7 +22,7 @@
 </a>
 &nbsp;
 <a href="https://github.com/TejaPriyan?tab=repositories">
-  <img src="https://img.shields.io/badge/PUBLIC%20REPOS-74-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositories"/>
+  <img src="https://img.shields.io/badge/PUBLIC%20REPOS-75-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Repositories"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/tejapriyan/">
@@ -67,7 +67,7 @@ I build software that bridges computational rigor with high aesthetic fidelity �
 const tejaPriyan = {
   name: "Teja Priyan",
   role: "AI Engineer & Full-Stack Architect",
-  status: "Shipping 74 open-source AI, WebGL & media apps ⚡",
+  status: "Shipping 75 open-source AI, WebGL & media apps ⚡",
   flagshipModel: "Tejapriyan-8B-GGUF",
 
   coreArsenal: {
@@ -331,7 +331,7 @@ A curated arcade of custom-engineered 3D racers, anime RPGs, voxel sandboxes, an
 
 ---
 
-## 📂 Complete Public Repository Directory (74 Repositories)
+## 📂 Complete Public Repository Directory (75 Repositories)
 
 Every public repository across AI, Web Intelligence, Creative Studios, 3D Games, Privacy Tools, and Full-Stack Platforms — audited, CI-verified, and categorized below:
 
@@ -366,78 +366,79 @@ Every public repository across AI, Web Intelligence, Creative Studios, 3D Games,
 | 20 | **[`StegoReveal`](https://github.com/TejaPriyan/StegoReveal)** | Standalone zero-knowledge in-browser steganography extractor & decryptor | `HTML` / `Web Crypto` | [Repo](https://github.com/TejaPriyan/StegoReveal) • [Live](https://stegoreveal.vercel.app) |
 | 21 | **[`tejax-publisher`](https://github.com/TejaPriyan/tejax-publisher)** | Local-first Next.js command center for GitHub/Vercel release & repo publishing | `Next.js` / `TS` | [Repo](https://github.com/TejaPriyan/tejax-publisher) |
 
-### 🎬 Creative Video, Audio, Motion & Visual Studios (16)
+### 🎬 Creative Video, Audio, Motion & Visual Studios (17)
 
 | # | Repository | Description | Stack | Links |
 |:---:|---|---|:---:|:---:|
-| 22 | **[`motionmint-studio`](https://github.com/TejaPriyan/motionmint-studio)** | 100% browser-based multi-track video editor with 15 editable motion templates | `TypeScript` / `React` | [Repo](https://github.com/TejaPriyan/motionmint-studio) • [Live](https://motionmint-studio-rho.vercel.app) |
-| 23 | **[`ai-green-screen-video-editor`](https://github.com/TejaPriyan/ai-green-screen-video-editor)** | ChromaForge — real-time WebGL AI green-screen studio with 15+ virtual scenes | `Next.js 16` / `WebGL` | [Repo](https://github.com/TejaPriyan/ai-green-screen-video-editor) • [Live](https://tejapriyan-green-screen-studio.vercel.app) |
-| 24 | **[`ascii-motion-studio`](https://github.com/TejaPriyan/ascii-motion-studio)** | Local zero-upload photo & video to animated colorful ASCII art studio | `TypeScript` / `Vite 8` | [Repo](https://github.com/TejaPriyan/ascii-motion-studio) • [Live](https://tejapriyan-ascii-motion.vercel.app) |
-| 25 | **[`tejax-cinematic-engine`](https://github.com/TejaPriyan/tejax-cinematic-engine)** | Next.js 16 real-time broadcast reel studio with voiceover & SRT caption deck | `Next.js 16` / `TS` | [Repo](https://github.com/TejaPriyan/tejax-cinematic-engine) • [Live](https://tejapriyan-cinematic-engine.vercel.app) |
-| 26 | **[`gpt-astra-motion-graphics-reel`](https://github.com/TejaPriyan/gpt-astra-motion-graphics-reel)** | 60fps interactive TypeScript & Canvas kinetic typography motion-graphics reel | `TypeScript` / `Canvas` | [Repo](https://github.com/TejaPriyan/gpt-astra-motion-graphics-reel) • [Live](https://tejapriyan-gpt-astra-reel.vercel.app) |
-| 27 | **[`profile-animation-studio`](https://github.com/TejaPriyan/profile-animation-studio)** | Python procedural 3D ASCII, wireframe & cinematic drone GIF/MP4 studio | `Python` / `Showcase` | [Repo](https://github.com/TejaPriyan/profile-animation-studio) • [Live](https://tejapriyan-profile-animation.vercel.app) |
-| 28 | **[`Tex-Clip`](https://github.com/TejaPriyan/Tex-Clip)** | AI-powered YouTube & long-form video clipping studio for 9:16 vertical shorts | `Python` / `React` | [Repo](https://github.com/TejaPriyan/Tex-Clip) • [Live](https://texclip.vercel.app/) |
-| 29 | **[`MotionLab`](https://github.com/TejaPriyan/MotionLab)** | Interactive kinetic typography & Matter.js physics laboratory with Web Audio | `Canvas` / `Matter.js` | [Repo](https://github.com/TejaPriyan/MotionLab) • [Live](https://motionlab1.vercel.app/) |
-| 30 | **[`Typecraft`](https://github.com/TejaPriyan/Typecraft)** | 3D kinetic typography and WebGL physics motion laboratory | `HTML5` / `Three.js` | [Repo](https://github.com/TejaPriyan/Typecraft) • [Live](https://typecraft1.vercel.app/) |
-| 31 | **[`Audnexa`](https://github.com/TejaPriyan/Audnexa)** | Privacy-first browser audio studio with backing track FX & WSOLA tempo control | `HTML` / `Web Audio` | [Repo](https://github.com/TejaPriyan/Audnexa) • [Live](https://tejapriyan.github.io/Audnexa/) |
-| 32 | **[`REACT`](https://github.com/TejaPriyan/REACT)** | Audio-reactive 3D visualizer & motion design canvas exporter | `HTML5` / `Web Audio` | [Repo](https://github.com/TejaPriyan/REACT) • [Live](https://reactsound.vercel.app/) |
-| 33 | **[`PixelBoom`](https://github.com/TejaPriyan/PixelBoom)** | Zero-dependency local browser photo editor with 11 inbuilt image engines | `HTML` / `Canvas` | [Repo](https://github.com/TejaPriyan/PixelBoom) • [Live](https://pixelboom1.vercel.app) |
-| 34 | **[`INK-FLOW`](https://github.com/TejaPriyan/INK-FLOW)** | Watch uploaded images draw themselves across 6 artistic procedural stroke modes | `JavaScript` / `Vite 8` | [Repo](https://github.com/TejaPriyan/INK-FLOW) • [Live](https://inkflowdraw.vercel.app) |
-| 35 | **[`Popsel`](https://github.com/TejaPriyan/Popsel)** | Interactive pixel reveal studio with 60 FPS video & GIF export | `HTML5 Canvas` | [Repo](https://github.com/TejaPriyan/Popsel) • [Live](https://popsel.vercel.app) |
-| 36 | **[`Showreel`](https://github.com/TejaPriyan/Showreel)** | Interactive dual showreel & procedural 3D motion design exporter | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Showreel) • [Live](https://tejapriyan.github.io/Showreel/) |
-| 37 | **[`teja-priyan-showreel`](https://github.com/TejaPriyan/teja-priyan-showreel)** | Programmatic 1080×1920 vertical product launch reels built with Remotion 4 | `Remotion 4` / `TS` | [Repo](https://github.com/TejaPriyan/teja-priyan-showreel) |
+| 22 | **[`paper-cut-studio`](https://github.com/TejaPriyan/paper-cut-studio)** | Stop-motion paper collage video studio with AI cutout, 17 templates & MP4/GIF export | `React` / `Remotion` | [Repo](https://github.com/TejaPriyan/paper-cut-studio) • [Live](https://papercut1.vercel.app/) |
+| 23 | **[`motionmint-studio`](https://github.com/TejaPriyan/motionmint-studio)** | 100% browser-based multi-track video editor with 15 editable motion templates | `TypeScript` / `React` | [Repo](https://github.com/TejaPriyan/motionmint-studio) • [Live](https://motionmint-studio-rho.vercel.app) |
+| 24 | **[`ai-green-screen-video-editor`](https://github.com/TejaPriyan/ai-green-screen-video-editor)** | ChromaForge — real-time WebGL AI green-screen studio with 15+ virtual scenes | `Next.js 16` / `WebGL` | [Repo](https://github.com/TejaPriyan/ai-green-screen-video-editor) • [Live](https://tejapriyan-green-screen-studio.vercel.app) |
+| 25 | **[`ascii-motion-studio`](https://github.com/TejaPriyan/ascii-motion-studio)** | Local zero-upload photo & video to animated colorful ASCII art studio | `TypeScript` / `Vite 8` | [Repo](https://github.com/TejaPriyan/ascii-motion-studio) • [Live](https://tejapriyan-ascii-motion.vercel.app) |
+| 26 | **[`tejax-cinematic-engine`](https://github.com/TejaPriyan/tejax-cinematic-engine)** | Next.js 16 real-time broadcast reel studio with voiceover & SRT caption deck | `Next.js 16` / `TS` | [Repo](https://github.com/TejaPriyan/tejax-cinematic-engine) • [Live](https://tejapriyan-cinematic-engine.vercel.app) |
+| 27 | **[`gpt-astra-motion-graphics-reel`](https://github.com/TejaPriyan/gpt-astra-motion-graphics-reel)** | 60fps interactive TypeScript & Canvas kinetic typography motion-graphics reel | `TypeScript` / `Canvas` | [Repo](https://github.com/TejaPriyan/gpt-astra-motion-graphics-reel) • [Live](https://tejapriyan-gpt-astra-reel.vercel.app) |
+| 28 | **[`profile-animation-studio`](https://github.com/TejaPriyan/profile-animation-studio)** | Python procedural 3D ASCII, wireframe & cinematic drone GIF/MP4 studio | `Python` / `Showcase` | [Repo](https://github.com/TejaPriyan/profile-animation-studio) • [Live](https://tejapriyan-profile-animation.vercel.app) |
+| 29 | **[`Tex-Clip`](https://github.com/TejaPriyan/Tex-Clip)** | AI-powered YouTube & long-form video clipping studio for 9:16 vertical shorts | `Python` / `React` | [Repo](https://github.com/TejaPriyan/Tex-Clip) • [Live](https://texclip.vercel.app/) |
+| 30 | **[`MotionLab`](https://github.com/TejaPriyan/MotionLab)** | Interactive kinetic typography & Matter.js physics laboratory with Web Audio | `Canvas` / `Matter.js` | [Repo](https://github.com/TejaPriyan/MotionLab) • [Live](https://motionlab1.vercel.app/) |
+| 31 | **[`Typecraft`](https://github.com/TejaPriyan/Typecraft)** | 3D kinetic typography and WebGL physics motion laboratory | `HTML5` / `Three.js` | [Repo](https://github.com/TejaPriyan/Typecraft) • [Live](https://typecraft1.vercel.app/) |
+| 32 | **[`Audnexa`](https://github.com/TejaPriyan/Audnexa)** | Privacy-first browser audio studio with backing track FX & WSOLA tempo control | `HTML` / `Web Audio` | [Repo](https://github.com/TejaPriyan/Audnexa) • [Live](https://tejapriyan.github.io/Audnexa/) |
+| 33 | **[`REACT`](https://github.com/TejaPriyan/REACT)** | Audio-reactive 3D visualizer & motion design canvas exporter | `HTML5` / `Web Audio` | [Repo](https://github.com/TejaPriyan/REACT) • [Live](https://reactsound.vercel.app/) |
+| 34 | **[`PixelBoom`](https://github.com/TejaPriyan/PixelBoom)** | Zero-dependency local browser photo editor with 11 inbuilt image engines | `HTML` / `Canvas` | [Repo](https://github.com/TejaPriyan/PixelBoom) • [Live](https://pixelboom1.vercel.app) |
+| 35 | **[`INK-FLOW`](https://github.com/TejaPriyan/INK-FLOW)** | Watch uploaded images draw themselves across 6 artistic procedural stroke modes | `JavaScript` / `Vite 8` | [Repo](https://github.com/TejaPriyan/INK-FLOW) • [Live](https://inkflowdraw.vercel.app) |
+| 36 | **[`Popsel`](https://github.com/TejaPriyan/Popsel)** | Interactive pixel reveal studio with 60 FPS video & GIF export | `HTML5 Canvas` | [Repo](https://github.com/TejaPriyan/Popsel) • [Live](https://popsel.vercel.app) |
+| 37 | **[`Showreel`](https://github.com/TejaPriyan/Showreel)** | Interactive dual showreel & procedural 3D motion design exporter | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Showreel) • [Live](https://tejapriyan.github.io/Showreel/) |
+| 38 | **[`teja-priyan-showreel`](https://github.com/TejaPriyan/teja-priyan-showreel)** | Programmatic 1080×1920 vertical product launch reels built with Remotion 4 | `Remotion 4` / `TS` | [Repo](https://github.com/TejaPriyan/teja-priyan-showreel) |
 
 ### 🎮 3D Worlds, Multiplayer Arenas & Browser/Mobile Games (20)
 
 | # | Repository | Description | Stack | Links |
 |:---:|---|---|:---:|:---:|
-| 38 | **[`the-infinite-heist`](https://github.com/TejaPriyan/the-infinite-heist)** | Co-op 3D multiplayer heist with WebRTC proximity voice, AI Director & Solo Mode | `Three.js` / `Socket.IO` | [Repo](https://github.com/TejaPriyan/the-infinite-heist) • [Play](https://tejapriyan-infinite-heist.vercel.app) |
-| 39 | **[`PLAYVERSE`](https://github.com/TejaPriyan/PLAYVERSE)** | Real-time server-authoritative multiplayer browser gaming platform | `TypeScript` / `WS` | [Repo](https://github.com/TejaPriyan/PLAYVERSE) • [Play](https://playverse-production.up.railway.app) |
-| 40 | **[`sunrift`](https://github.com/TejaPriyan/sunrift)** | Cel-shaded 120Hz 3D Three.js desert hover-racer built around altitude boost physics | `TypeScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/sunrift) • [Play](https://tejapriyan-sunrift.vercel.app) |
-| 41 | **[`granite-strikers-veloce24`](https://github.com/TejaPriyan/granite-strikers-veloce24)** | 120Hz Three.js + React 3D anime striker arena with Magnus curve-spin physics | `React` / `Three.js` | [Repo](https://github.com/TejaPriyan/granite-strikers-veloce24) • [Play](https://tejapriyan-granite-strikers.vercel.app) |
-| 42 | **[`animeverse`](https://github.com/TejaPriyan/animeverse)** | Cozy 2D browser anime RPG built with Phaser 3, React, and TypeScript | `Phaser 3` / `TS` | [Repo](https://github.com/TejaPriyan/animeverse) • [Play](https://tejapriyan-animeverse.vercel.app) |
-| 43 | **[`teja-mini-world`](https://github.com/TejaPriyan/teja-mini-world)** | Dual-mode 2D Pixel & 3D Low-Poly Three.js browser sandbox city | `Three.js` / `Vite 7` | [Repo](https://github.com/TejaPriyan/teja-mini-world) • [Play](https://tejapriyan-mini-world.vercel.app) |
-| 44 | **[`ferrari-showroom`](https://github.com/TejaPriyan/ferrari-showroom)** | Interactive Three.js WebGL PBR Ferrari 458 Italia 3D showroom with HDR lighting | `Three.js` / `WebGL` | [Repo](https://github.com/TejaPriyan/ferrari-showroom) • [Live](https://tejapriyan-ferrari-showroom.vercel.app) |
-| 45 | **[`REALCRAFT`](https://github.com/TejaPriyan/REALCRAFT)** | 4K 3D browser voxel adventure & open-world sandbox powered by Three.js | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/REALCRAFT) • [Play](https://realcraft-kappa.vercel.app) |
-| 46 | **[`BRICKVERSE`](https://github.com/TejaPriyan/BRICKVERSE)** | Free 3D toy-brick open-world browser builder built with Vite 8 & Three.js | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/BRICKVERSE) • [Play](https://brickverse-three.vercel.app) |
-| 47 | **[`TEJAX-Bike-Race`](https://github.com/TejaPriyan/TEJAX-Bike-Race)** | 3D neon superbike arcade racer built with React Three Fiber & Three.js | `TypeScript` / `R3F` | [Repo](https://github.com/TejaPriyan/TEJAX-Bike-Race) • [Play](https://tejax-bike-race.vercel.app) |
-| 48 | **[`TEJAX-Kart`](https://github.com/TejaPriyan/TEJAX-Kart)** | Apex Protocol — Three.js 3D browser arcade combat kart racer & LAN server | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/TEJAX-Kart) • [Play](https://tejax-kart.vercel.app) |
-| 49 | **[`Trail-Rider`](https://github.com/TejaPriyan/Trail-Rider)** | Endless downhill mountain-bike runner built with Three.js ES modules | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Trail-Rider) • [Play](https://trailrider-xi.vercel.app) |
-| 50 | **[`Night-Stalker`](https://github.com/TejaPriyan/Night-Stalker)** | VX-99 Nightstalker — 3D WebGL aerial pursuit & gunship combat game | `JavaScript` / `WebGL` | [Repo](https://github.com/TejaPriyan/Night-Stalker) • [Play](https://tejapriyan.github.io/Night-Stalker/) |
-| 51 | **[`Santa-Workshop`](https://github.com/TejaPriyan/Santa-Workshop)** | Interactive 3D Three.js voxel North Pole workshop simulation | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Santa-Workshop) • [Live](https://santaworkshop.vercel.app) |
-| 52 | **[`Follower-City`](https://github.com/TejaPriyan/Follower-City)** | Roblox 3D city + Supabase schema & admin dashboard where followers get buildings | `Lua` / `Supabase` | [Repo](https://github.com/TejaPriyan/Follower-City) • [Live](https://followercity.vercel.app) |
-| 53 | **[`Teja-Imapct`](https://github.com/TejaPriyan/Teja-Imapct)** | Teja's Impact v0.7 (Aetherfall) — Unity 3D action-RPG prototype & WebGL build | `C#` / `Unity WebGL` | [Repo](https://github.com/TejaPriyan/Teja-Imapct) • [Play](https://tejapriyan.github.io/Teja-Imapct/) |
-| 54 | **[`Gamehub`](https://github.com/TejaPriyan/Gamehub)** | Cyberpunk gaming world with custom player cards and live arenas | `TypeScript` / `Astro` | [Repo](https://github.com/TejaPriyan/Gamehub) • [Live](https://tejapriyan.github.io/Gamehub/) |
-| 55 | **[`TejaGamehub`](https://github.com/TejaPriyan/TejaGamehub)** | 15 cyberpunk retro arcade browser mini-games & 3D wave arena | `HTML5 Canvas` | [Repo](https://github.com/TejaPriyan/TejaGamehub) • [Live](https://tejapriyan.github.io/TejaGamehub/) |
-| 56 | **[`GlitchRoom`](https://github.com/TejaPriyan/GlitchRoom)** | Atmospheric psychological glitch puzzle & surreal escape room | `HTML` / `Shaders` | [Repo](https://github.com/TejaPriyan/GlitchRoom) • [Play](https://glitchroom.vercel.app) |
-| 57 | **[`tp-world`](https://github.com/TejaPriyan/tp-world)** | Vintage-styled Android Kotlin & Jetpack Compose multi-game mobile arcade | `Kotlin` / `Compose` | [Repo](https://github.com/TejaPriyan/tp-world) |
+| 39 | **[`the-infinite-heist`](https://github.com/TejaPriyan/the-infinite-heist)** | Co-op 3D multiplayer heist with WebRTC proximity voice, AI Director & Solo Mode | `Three.js` / `Socket.IO` | [Repo](https://github.com/TejaPriyan/the-infinite-heist) • [Play](https://tejapriyan-infinite-heist.vercel.app) |
+| 40 | **[`PLAYVERSE`](https://github.com/TejaPriyan/PLAYVERSE)** | Real-time server-authoritative multiplayer browser gaming platform | `TypeScript` / `WS` | [Repo](https://github.com/TejaPriyan/PLAYVERSE) • [Play](https://playverse-production.up.railway.app) |
+| 41 | **[`sunrift`](https://github.com/TejaPriyan/sunrift)** | Cel-shaded 120Hz 3D Three.js desert hover-racer built around altitude boost physics | `TypeScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/sunrift) • [Play](https://tejapriyan-sunrift.vercel.app) |
+| 42 | **[`granite-strikers-veloce24`](https://github.com/TejaPriyan/granite-strikers-veloce24)** | 120Hz Three.js + React 3D anime striker arena with Magnus curve-spin physics | `React` / `Three.js` | [Repo](https://github.com/TejaPriyan/granite-strikers-veloce24) • [Play](https://tejapriyan-granite-strikers.vercel.app) |
+| 43 | **[`animeverse`](https://github.com/TejaPriyan/animeverse)** | Cozy 2D browser anime RPG built with Phaser 3, React, and TypeScript | `Phaser 3` / `TS` | [Repo](https://github.com/TejaPriyan/animeverse) • [Play](https://tejapriyan-animeverse.vercel.app) |
+| 44 | **[`teja-mini-world`](https://github.com/TejaPriyan/teja-mini-world)** | Dual-mode 2D Pixel & 3D Low-Poly Three.js browser sandbox city | `Three.js` / `Vite 7` | [Repo](https://github.com/TejaPriyan/teja-mini-world) • [Play](https://tejapriyan-mini-world.vercel.app) |
+| 45 | **[`ferrari-showroom`](https://github.com/TejaPriyan/ferrari-showroom)** | Interactive Three.js WebGL PBR Ferrari 458 Italia 3D showroom with HDR lighting | `Three.js` / `WebGL` | [Repo](https://github.com/TejaPriyan/ferrari-showroom) • [Live](https://tejapriyan-ferrari-showroom.vercel.app) |
+| 46 | **[`REALCRAFT`](https://github.com/TejaPriyan/REALCRAFT)** | 4K 3D browser voxel adventure & open-world sandbox powered by Three.js | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/REALCRAFT) • [Play](https://realcraft-kappa.vercel.app) |
+| 47 | **[`BRICKVERSE`](https://github.com/TejaPriyan/BRICKVERSE)** | Free 3D toy-brick open-world browser builder built with Vite 8 & Three.js | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/BRICKVERSE) • [Play](https://brickverse-three.vercel.app) |
+| 48 | **[`TEJAX-Bike-Race`](https://github.com/TejaPriyan/TEJAX-Bike-Race)** | 3D neon superbike arcade racer built with React Three Fiber & Three.js | `TypeScript` / `R3F` | [Repo](https://github.com/TejaPriyan/TEJAX-Bike-Race) • [Play](https://tejax-bike-race.vercel.app) |
+| 49 | **[`TEJAX-Kart`](https://github.com/TejaPriyan/TEJAX-Kart)** | Apex Protocol — Three.js 3D browser arcade combat kart racer & LAN server | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/TEJAX-Kart) • [Play](https://tejax-kart.vercel.app) |
+| 50 | **[`Trail-Rider`](https://github.com/TejaPriyan/Trail-Rider)** | Endless downhill mountain-bike runner built with Three.js ES modules | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Trail-Rider) • [Play](https://trailrider-xi.vercel.app) |
+| 51 | **[`Night-Stalker`](https://github.com/TejaPriyan/Night-Stalker)** | VX-99 Nightstalker — 3D WebGL aerial pursuit & gunship combat game | `JavaScript` / `WebGL` | [Repo](https://github.com/TejaPriyan/Night-Stalker) • [Play](https://tejapriyan.github.io/Night-Stalker/) |
+| 52 | **[`Santa-Workshop`](https://github.com/TejaPriyan/Santa-Workshop)** | Interactive 3D Three.js voxel North Pole workshop simulation | `JavaScript` / `Three.js` | [Repo](https://github.com/TejaPriyan/Santa-Workshop) • [Live](https://santaworkshop.vercel.app) |
+| 53 | **[`Follower-City`](https://github.com/TejaPriyan/Follower-City)** | Roblox 3D city + Supabase schema & admin dashboard where followers get buildings | `Lua` / `Supabase` | [Repo](https://github.com/TejaPriyan/Follower-City) • [Live](https://followercity.vercel.app) |
+| 54 | **[`Teja-Imapct`](https://github.com/TejaPriyan/Teja-Imapct)** | Teja's Impact v0.7 (Aetherfall) — Unity 3D action-RPG prototype & WebGL build | `C#` / `Unity WebGL` | [Repo](https://github.com/TejaPriyan/Teja-Imapct) • [Play](https://tejapriyan.github.io/Teja-Imapct/) |
+| 55 | **[`Gamehub`](https://github.com/TejaPriyan/Gamehub)** | Cyberpunk gaming world with custom player cards and live arenas | `TypeScript` / `Astro` | [Repo](https://github.com/TejaPriyan/Gamehub) • [Live](https://tejapriyan.github.io/Gamehub/) |
+| 56 | **[`TejaGamehub`](https://github.com/TejaPriyan/TejaGamehub)** | 15 cyberpunk retro arcade browser mini-games & 3D wave arena | `HTML5 Canvas` | [Repo](https://github.com/TejaPriyan/TejaGamehub) • [Live](https://tejapriyan.github.io/TejaGamehub/) |
+| 57 | **[`GlitchRoom`](https://github.com/TejaPriyan/GlitchRoom)** | Atmospheric psychological glitch puzzle & surreal escape room | `HTML` / `Shaders` | [Repo](https://github.com/TejaPriyan/GlitchRoom) • [Play](https://glitchroom.vercel.app) |
+| 58 | **[`tp-world`](https://github.com/TejaPriyan/tp-world)** | Vintage-styled Android Kotlin & Jetpack Compose multi-game mobile arcade | `Kotlin` / `Compose` | [Repo](https://github.com/TejaPriyan/tp-world) |
 
 ### 🌐 Interactive Experiences, Companions & Portfolios (11)
 
 | # | Repository | Description | Stack | Links |
 |:---:|---|---|:---:|:---:|
-| 58 | **[`PORTFOLIO`](https://github.com/TejaPriyan/PORTFOLIO)** | Flagship 3D developer portfolio universe built with Next.js & Three.js | `Next.js` / `Three.js` | [Repo](https://github.com/TejaPriyan/PORTFOLIO) • [Live](https://portfoliotejapriyan.vercel.app/) |
-| 59 | **[`MyPortfolio`](https://github.com/TejaPriyan/MyPortfolio)** | Cyber-glass developer portfolio & interactive project showcase | `HTML` / `Tailwind` | [Repo](https://github.com/TejaPriyan/MyPortfolio) • [Live](https://tejapriyan-portfolio.vercel.app/) |
-| 60 | **[`myself-tejapriyan`](https://github.com/TejaPriyan/myself-tejapriyan)** | Glass-Tech Sanctuary — 3D neuroanatomy, Ami AI & multiplayer mini-games | `Three.js` / `Socket.IO` | [Repo](https://github.com/TejaPriyan/myself-tejapriyan) • [Live](https://tejapriyan.github.io/myself-tejapriyan/) |
-| 61 | **[`TejaPriyan-House`](https://github.com/TejaPriyan/TejaPriyan-House)** | Interactive 3D portfolio house built with React Three Fiber | `JavaScript` / `R3F` | [Repo](https://github.com/TejaPriyan/TejaPriyan-House) • [Live](https://tejapriyan.github.io/TejaPriyan-House) |
-| 62 | **[`PORTAL`](https://github.com/TejaPriyan/PORTAL)** | Interactive 3D WebGL portal & digital space gateway | `HTML` / `WebGL` | [Repo](https://github.com/TejaPriyan/PORTAL) • [Live](https://tejapriyan-portal.vercel.app) |
-| 63 | **[`the-website-that-hides-from-you`](https://github.com/TejaPriyan/the-website-that-hides-from-you)** | Sentient evasive web art that predicts cursor trajectory and physics-dodges | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/the-website-that-hides-from-you) • [Live](https://websitethathidesfromyou.vercel.app/) |
-| 64 | **[`My-Little-Pet`](https://github.com/TejaPriyan/My-Little-Pet)** | Desktop virtual pet game (Python/Pygame) paired with official web portal | `Python` / `Pygame` | [Repo](https://github.com/TejaPriyan/My-Little-Pet) • [Website](https://www.mylittlepet.in) |
-| 65 | **[`FLUFFY`](https://github.com/TejaPriyan/FLUFFY)** | Interactive real-time 3D furry virtual companion web app | `HTML` / `WebGL` | [Repo](https://github.com/TejaPriyan/FLUFFY) • [Live](https://tejapriyan.github.io/FLUFFY/) |
-| 66 | **[`TerminalPet`](https://github.com/TejaPriyan/TerminalPet)** | Retro terminal virtual pet CLI companion | `Python` | [Repo](https://github.com/TejaPriyan/TerminalPet) |
-| 67 | **[`DecoMyWall`](https://github.com/TejaPriyan/DecoMyWall)** | Yearwoven — 2026 Memory Walls, Wish Trees & Cozy Digital Gift Houses | `TypeScript` | [Repo](https://github.com/TejaPriyan/DecoMyWall) • [Live](https://decomywall.mylittlepet.in) |
-| 68 | **[`LOVELIT`](https://github.com/TejaPriyan/LOVELIT)** | Personalized digital gift creator with animated letters & interactive keepsakes | `TypeScript` | [Repo](https://github.com/TejaPriyan/LOVELIT) • [Live](https://lovelit.up.railway.app) |
+| 59 | **[`PORTFOLIO`](https://github.com/TejaPriyan/PORTFOLIO)** | Flagship 3D developer portfolio universe built with Next.js & Three.js | `Next.js` / `Three.js` | [Repo](https://github.com/TejaPriyan/PORTFOLIO) • [Live](https://portfoliotejapriyan.vercel.app/) |
+| 60 | **[`MyPortfolio`](https://github.com/TejaPriyan/MyPortfolio)** | Cyber-glass developer portfolio & interactive project showcase | `HTML` / `Tailwind` | [Repo](https://github.com/TejaPriyan/MyPortfolio) • [Live](https://tejapriyan-portfolio.vercel.app/) |
+| 61 | **[`myself-tejapriyan`](https://github.com/TejaPriyan/myself-tejapriyan)** | Glass-Tech Sanctuary — 3D neuroanatomy, Ami AI & multiplayer mini-games | `Three.js` / `Socket.IO` | [Repo](https://github.com/TejaPriyan/myself-tejapriyan) • [Live](https://tejapriyan.github.io/myself-tejapriyan/) |
+| 62 | **[`TejaPriyan-House`](https://github.com/TejaPriyan/TejaPriyan-House)** | Interactive 3D portfolio house built with React Three Fiber | `JavaScript` / `R3F` | [Repo](https://github.com/TejaPriyan/TejaPriyan-House) • [Live](https://tejapriyan.github.io/TejaPriyan-House) |
+| 63 | **[`PORTAL`](https://github.com/TejaPriyan/PORTAL)** | Interactive 3D WebGL portal & digital space gateway | `HTML` / `WebGL` | [Repo](https://github.com/TejaPriyan/PORTAL) • [Live](https://tejapriyan-portal.vercel.app) |
+| 64 | **[`the-website-that-hides-from-you`](https://github.com/TejaPriyan/the-website-that-hides-from-you)** | Sentient evasive web art that predicts cursor trajectory and physics-dodges | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/the-website-that-hides-from-you) • [Live](https://websitethathidesfromyou.vercel.app/) |
+| 65 | **[`My-Little-Pet`](https://github.com/TejaPriyan/My-Little-Pet)** | Desktop virtual pet game (Python/Pygame) paired with official web portal | `Python` / `Pygame` | [Repo](https://github.com/TejaPriyan/My-Little-Pet) • [Website](https://www.mylittlepet.in) |
+| 66 | **[`FLUFFY`](https://github.com/TejaPriyan/FLUFFY)** | Interactive real-time 3D furry virtual companion web app | `HTML` / `WebGL` | [Repo](https://github.com/TejaPriyan/FLUFFY) • [Live](https://tejapriyan.github.io/FLUFFY/) |
+| 67 | **[`TerminalPet`](https://github.com/TejaPriyan/TerminalPet)** | Retro terminal virtual pet CLI companion | `Python` | [Repo](https://github.com/TejaPriyan/TerminalPet) |
+| 68 | **[`DecoMyWall`](https://github.com/TejaPriyan/DecoMyWall)** | Yearwoven — 2026 Memory Walls, Wish Trees & Cozy Digital Gift Houses | `TypeScript` | [Repo](https://github.com/TejaPriyan/DecoMyWall) • [Live](https://decomywall.mylittlepet.in) |
+| 69 | **[`LOVELIT`](https://github.com/TejaPriyan/LOVELIT)** | Personalized digital gift creator with animated letters & interactive keepsakes | `TypeScript` | [Repo](https://github.com/TejaPriyan/LOVELIT) • [Live](https://lovelit.up.railway.app) |
 
 ### ⚡ Full-Stack Platforms, Productivity & Open-Source Utilities (6)
 
 | # | Repository | Description | Stack | Links |
 |:---:|---|---|:---:|:---:|
-| 69 | **[`VeltechHotel`](https://github.com/TejaPriyan/VeltechHotel)** | Full-stack luxury hotel reservation & RBAC admin platform (JWT + SQLite) | `Node.js` / `SQLite` | [Repo](https://github.com/TejaPriyan/VeltechHotel) • [Live](https://veltechhotel.onrender.com/) |
-| 70 | **[`Veltra-Track`](https://github.com/TejaPriyan/Veltra-Track)** | Real-time personal analytics & habit-tracking Progressive Web App | `HTML` / `PWA` | [Repo](https://github.com/TejaPriyan/Veltra-Track) • [Live](https://veltratrack.vercel.app/) |
-| 71 | **[`Task-Management-Website`](https://github.com/TejaPriyan/Task-Management-Website)** | TaskY — clean hackathon productivity & task management board | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/Task-Management-Website) • [Live](https://tejapriyan.github.io/Task-Management-Website/) |
-| 72 | **[`neon-readme`](https://github.com/TejaPriyan/neon-readme)** | Published NPM CLI utility for generating cyber-neon GitHub profile badges | `JavaScript` / `NPM` | [Repo](https://github.com/TejaPriyan/neon-readme) • [NPM](https://www.npmjs.com/package/neon-readme) |
-| 73 | **[`TejaPriyan`](https://github.com/TejaPriyan/TejaPriyan)** | GitHub profile repository & automated contribution snake workflow | `Markdown` / `Actions` | [Repo](https://github.com/TejaPriyan/TejaPriyan) |
-| 74 | **[`desktop-tutorial`](https://github.com/TejaPriyan/desktop-tutorial)** | GitHub Desktop starter tutorial repository | `Markdown` | [Repo](https://github.com/TejaPriyan/desktop-tutorial) |
+| 70 | **[`VeltechHotel`](https://github.com/TejaPriyan/VeltechHotel)** | Full-stack luxury hotel reservation & RBAC admin platform (JWT + SQLite) | `Node.js` / `SQLite` | [Repo](https://github.com/TejaPriyan/VeltechHotel) • [Live](https://veltechhotel.onrender.com/) |
+| 71 | **[`Veltra-Track`](https://github.com/TejaPriyan/Veltra-Track)** | Real-time personal analytics & habit-tracking Progressive Web App | `HTML` / `PWA` | [Repo](https://github.com/TejaPriyan/Veltra-Track) • [Live](https://veltratrack.vercel.app/) |
+| 72 | **[`Task-Management-Website`](https://github.com/TejaPriyan/Task-Management-Website)** | TaskY — clean hackathon productivity & task management board | `HTML` / `JavaScript` | [Repo](https://github.com/TejaPriyan/Task-Management-Website) • [Live](https://tejapriyan.github.io/Task-Management-Website/) |
+| 73 | **[`neon-readme`](https://github.com/TejaPriyan/neon-readme)** | Published NPM CLI utility for generating cyber-neon GitHub profile badges | `JavaScript` / `NPM` | [Repo](https://github.com/TejaPriyan/neon-readme) • [NPM](https://www.npmjs.com/package/neon-readme) |
+| 74 | **[`TejaPriyan`](https://github.com/TejaPriyan/TejaPriyan)** | GitHub profile repository & automated contribution snake workflow | `Markdown` / `Actions` | [Repo](https://github.com/TejaPriyan/TejaPriyan) |
+| 75 | **[`desktop-tutorial`](https://github.com/TejaPriyan/desktop-tutorial)** | GitHub Desktop starter tutorial repository | `Markdown` | [Repo](https://github.com/TejaPriyan/desktop-tutorial) |
 
 ---
 
